@@ -1,0 +1,2001 @@
+patient_id,name,age,gender,diagnosis,zip
+PT-0001,James Rodriguez,49,Male,Renal Failure,10044
+PT-0002,Carlos Williams,72,Male,Pneumonia,10001
+PT-0003,Richard Davis,82,Male,Cellulitis,10001
+PT-0004,Carlos Singh,46,Male,UTI,10301
+PT-0005,Mary Garcia,72,Female,Hypertension Crisis,10003
+PT-0006,Richard Sharma,31,Male,Stroke,10028
+PT-0007,Amit Patel,51,Male,Pneumonia,10040
+PT-0008,Vikram Williams,88,Male,Cancer Treatment,10314
+PT-0009,Elena Miller,26,Female,Pneumonia,10128
+PT-0010,Jennifer Davis,30,Female,Liver Disease,10003
+PT-0011,Ananya Garcia,65,Female,Asthma Attack,10075
+PT-0012,Jennifer Fernandez,39,Female,Gastroenteritis,10128
+PT-0013,Arjun Kumar,52,Male,Gastroenteritis,10128
+PT-0014,Patricia Davis,22,Female,Hypertension Crisis,10028
+PT-0015,Jennifer Miller,90,Female,Hypertension Crisis,10075
+PT-0016,Fatima Khan,36,Female,Sepsis,10044
+PT-0017,Carlos Kim,51,Male,Deep Vein Thrombosis,10032
+PT-0018,Ananya Davis,35,Female,Bronchitis,10452
+PT-0019,Robert Brown,37,Male,COPD Exacerbation,10032
+PT-0020,Vikram Kumar,77,Male,Bronchitis,10003
+PT-0021,Michael Kim,52,Male,Hypertension Crisis,10036
+PT-0022,Maria Garcia,76,Female,Cardiac Arrest,10003
+PT-0023,Ali Brown,56,Male,Bronchitis,10314
+PT-0024,David Patel,38,Male,Gastroenteritis,10461
+PT-0025,Hiroshi Sharma,80,Male,Cardiac Arrest,10036
+PT-0026,Karen Davis,25,Female,Renal Failure,10301
+PT-0027,John Chen,26,Male,Gastroenteritis,10044
+PT-0028,Mohammed Kim,39,Male,Sepsis,10461
+PT-0029,Susan Kim,43,Female,Cancer Treatment,10028
+PT-0030,Sakura Wang,75,Female,Diabetes Complications,10128
+PT-0031,John Sharma,20,Male,Deep Vein Thrombosis,10467
+PT-0032,Wei Davis,18,Male,Stroke,10019
+PT-0033,John Johnson,60,Male,Stroke,10461
+PT-0034,Thomas Chen,45,Male,Gastroenteritis,10044
+PT-0035,Jessica Chen,70,Female,Appendicitis,10036
+PT-0036,Sanjay Patel,72,Male,Anemia,10040
+PT-0037,Michael Johnson,69,Male,Hypertension Crisis,10036
+PT-0038,Richard Miller,86,Male,UTI,10044
+PT-0039,Elizabeth Rodriguez,77,Female,Renal Failure,10023
+PT-0040,Rosa Brown,24,Female,Gastroenteritis,10001
+PT-0041,Joseph Garcia,70,Male,Heart Failure,10452
+PT-0042,Vikram Johnson,39,Male,Liver Disease,10001
+PT-0043,Sarah Khan,54,Female,Anemia,10467
+PT-0044,Barbara Miller,55,Female,Appendicitis,10019
+PT-0045,Raj Johnson,24,Male,Deep Vein Thrombosis,10452
+PT-0046,Robert Wang,28,Male,COPD Exacerbation,10023
+PT-0047,Joseph Kumar,33,Male,Deep Vein Thrombosis,10128
+PT-0048,Hiroshi Williams,71,Male,Deep Vein Thrombosis,10301
+PT-0049,Sarah Miller,58,Female,Renal Failure,10003
+PT-0050,Barbara Martinez,76,Female,Hypertension Crisis,10023
+PT-0051,Arjun Fernandez,90,Male,Diabetes Complications,10023
+PT-0052,Ali Rodriguez,34,Male,Asthma Attack,10023
+PT-0053,Amit Martinez,38,Male,UTI,10467
+PT-0054,Kavita Wang,19,Female,Gastroenteritis,10010
+PT-0055,David Rodriguez,32,Male,Diabetes Complications,10467
+PT-0056,Thomas Martinez,44,Male,Hypertension Crisis,10075
+PT-0057,Aisha Chen,50,Female,Pneumonia,10023
+PT-0058,Sarah Johnson,18,Female,Hypertension Crisis,10044
+PT-0059,Elizabeth Khan,88,Female,Anemia,10467
+PT-0060,Michael Williams,37,Male,Gastroenteritis,10019
+PT-0061,Elena Kim,36,Female,Anemia,10044
+PT-0062,Daniel Patel,23,Male,Asthma Attack,10075
+PT-0063,Michael Patel,89,Male,Anemia,10314
+PT-0064,Joseph Garcia,40,Male,Anemia,10001
+PT-0065,Raj Singh,49,Male,Sepsis,10065
+PT-0066,Vikram Johnson,78,Male,Renal Failure,10075
+PT-0067,Ananya Martinez,47,Female,Renal Failure,10001
+PT-0068,Vikram Sharma,53,Male,Stroke,10003
+PT-0069,Aisha Kumar,86,Female,Hypertension Crisis,10001
+PT-0070,Thomas Garcia,92,Male,Sepsis,10019
+PT-0071,Hiroshi Singh,62,Male,Hypertension Crisis,10032
+PT-0072,Vikram Tanaka,42,Male,Sepsis,10019
+PT-0073,Mary Wang,86,Female,Appendicitis,10022
+PT-0074,Jennifer Sharma,58,Female,Diabetes Complications,10010
+PT-0075,Maria Sharma,69,Female,Cancer Treatment,10467
+PT-0076,Richard Singh,66,Male,COPD Exacerbation,10314
+PT-0077,Fatima Kim,18,Female,Cancer Treatment,10010
+PT-0078,Sanjay Tanaka,59,Male,UTI,10040
+PT-0079,Susan Wang,78,Female,COPD Exacerbation,10023
+PT-0080,Aisha Fernandez,60,Female,Stroke,10128
+PT-0081,Jessica Miller,36,Female,Cardiac Arrest,10019
+PT-0082,Mohammed Fernandez,27,Male,UTI,10032
+PT-0083,Vikram Chen,69,Male,Renal Failure,10044
+PT-0084,Michael Singh,46,Male,COPD Exacerbation,10461
+PT-0085,Patricia Kim,49,Female,Diabetes Complications,10040
+PT-0086,Arjun Wang,89,Male,Cellulitis,10016
+PT-0087,Kavita Wang,72,Female,Gastroenteritis,10040
+PT-0088,Mohammed Khan,51,Male,Renal Failure,10003
+PT-0089,Jessica Rodriguez,74,Female,Stroke,10010
+PT-0090,Thomas Sharma,58,Male,Gastroenteritis,10023
+PT-0091,David Davis,67,Male,Fracture,10075
+PT-0092,Sanjay Singh,60,Male,Gastroenteritis,10040
+PT-0093,Patricia Miller,71,Female,Liver Disease,10301
+PT-0094,Wei Kumar,79,Male,Cardiac Arrest,10022
+PT-0095,Fatima Singh,86,Female,Gastroenteritis,10314
+PT-0096,Mohammed Davis,52,Male,Anemia,10452
+PT-0097,Vikram Sharma,69,Male,COPD Exacerbation,10040
+PT-0098,Hiroshi Kim,21,Male,Liver Disease,10301
+PT-0099,John Singh,35,Male,UTI,10065
+PT-0100,Thomas Kumar,59,Male,Appendicitis,10040
+PT-0101,Priya Kumar,53,Female,Anemia,10003
+PT-0102,Mohammed Smith,87,Male,Pneumonia,10022
+PT-0103,John Johnson,21,Male,Renal Failure,10075
+PT-0104,Hiroshi Jones,48,Male,Fracture,10452
+PT-0105,Wei Miller,77,Male,Sepsis,10022
+PT-0106,Hiroshi Fernandez,32,Male,COPD Exacerbation,10010
+PT-0107,Wei Smith,57,Male,Deep Vein Thrombosis,10028
+PT-0108,Susan Williams,49,Female,Diabetes Complications,10010
+PT-0109,Wei Johnson,62,Male,Gastroenteritis,10032
+PT-0110,Jennifer Wang,61,Female,Cardiac Arrest,10032
+PT-0111,Linda Singh,64,Female,UTI,10044
+PT-0112,Elizabeth Wang,52,Female,Cellulitis,10467
+PT-0113,Sakura Singh,52,Female,Hypertension Crisis,10128
+PT-0114,Thomas Khan,49,Male,UTI,10301
+PT-0115,Priya Smith,81,Female,Hypertension Crisis,10065
+PT-0116,Susan Patel,51,Female,Hypertension Crisis,10003
+PT-0117,Rosa Smith,84,Female,Appendicitis,10023
+PT-0118,Sanjay Chen,89,Male,Renal Failure,10452
+PT-0119,Sakura Smith,29,Female,Cancer Treatment,10128
+PT-0120,Jessica Martinez,92,Female,Asthma Attack,10452
+PT-0121,Maria Kim,60,Female,Asthma Attack,10040
+PT-0122,Karen Rodriguez,47,Female,Diabetes Complications,10075
+PT-0123,Linda Kim,41,Female,Appendicitis,10075
+PT-0124,Sarah Tanaka,85,Female,Cellulitis,10010
+PT-0125,Richard Martinez,47,Male,Asthma Attack,10065
+PT-0126,Mary Kim,34,Female,Sepsis,10019
+PT-0127,Carlos Martinez,34,Male,Heart Failure,10036
+PT-0128,Wei Martinez,78,Male,Heart Failure,10040
+PT-0129,Elizabeth Johnson,50,Female,Heart Failure,10036
+PT-0130,Vikram Chen,27,Male,Deep Vein Thrombosis,10019
+PT-0131,David Tanaka,56,Male,Stroke,10128
+PT-0132,Carlos Singh,46,Male,Bronchitis,10028
+PT-0133,Sakura Martinez,72,Female,Cancer Treatment,10301
+PT-0134,Hiroshi Brown,44,Male,Appendicitis,10003
+PT-0135,William Davis,40,Male,Gastroenteritis,10023
+PT-0136,James Singh,75,Male,Cellulitis,10452
+PT-0137,Patricia Davis,54,Female,Cancer Treatment,10040
+PT-0138,Joseph Rodriguez,43,Male,Anemia,10036
+PT-0139,David Rodriguez,36,Male,Stroke,10019
+PT-0140,Daniel Fernandez,90,Male,Cancer Treatment,10040
+PT-0141,Arjun Martinez,69,Male,Sepsis,10461
+PT-0142,Sakura Williams,23,Female,Anemia,10016
+PT-0143,Mary Williams,47,Female,Deep Vein Thrombosis,10301
+PT-0144,Thomas Tanaka,23,Male,COPD Exacerbation,10452
+PT-0145,Sarah Garcia,92,Female,Anemia,10452
+PT-0146,Mohammed Patel,70,Male,Hypertension Crisis,10016
+PT-0147,William Sharma,70,Male,Heart Failure,10010
+PT-0148,Rosa Johnson,76,Female,Stroke,10016
+PT-0149,Priya Brown,69,Female,Bronchitis,10001
+PT-0150,Maria Johnson,42,Female,Bronchitis,10022
+PT-0151,Sakura Johnson,44,Female,Sepsis,10467
+PT-0152,Daniel Khan,80,Male,Diabetes Complications,10001
+PT-0153,William Martinez,88,Male,Cardiac Arrest,10467
+PT-0154,Jennifer Davis,32,Female,UTI,10036
+PT-0155,Mohammed Martinez,83,Male,Sepsis,10032
+PT-0156,Mei Davis,76,Female,Gastroenteritis,10044
+PT-0157,Susan Fernandez,83,Female,Fracture,10023
+PT-0158,Maria Sharma,82,Female,Sepsis,10001
+PT-0159,Karen Tanaka,92,Female,Heart Failure,10044
+PT-0160,Rosa Chen,62,Female,Hypertension Crisis,10467
+PT-0161,Sakura Sharma,42,Female,Renal Failure,10301
+PT-0162,Jessica Singh,23,Female,Hypertension Crisis,10452
+PT-0163,Fatima Jones,81,Female,Pneumonia,10044
+PT-0164,Linda Khan,30,Female,Bronchitis,10040
+PT-0165,David Singh,37,Male,Stroke,10452
+PT-0166,Priya Fernandez,68,Female,Stroke,10016
+PT-0167,Priya Chen,87,Female,Pneumonia,10314
+PT-0168,Joseph Martinez,47,Male,Stroke,10032
+PT-0169,Michael Khan,39,Male,Cancer Treatment,10001
+PT-0170,Raj Johnson,55,Male,Asthma Attack,10022
+PT-0171,Barbara Davis,85,Female,Anemia,10301
+PT-0172,William Garcia,28,Male,Cellulitis,10028
+PT-0173,Mohammed Tanaka,36,Male,Renal Failure,10040
+PT-0174,Sakura Rodriguez,19,Female,UTI,10010
+PT-0175,John Khan,62,Male,Deep Vein Thrombosis,10010
+PT-0176,Sarah Khan,56,Female,Appendicitis,10028
+PT-0177,Linda Davis,66,Female,Deep Vein Thrombosis,10022
+PT-0178,Karen Smith,68,Female,Sepsis,10001
+PT-0179,Hiroshi Chen,54,Male,Renal Failure,10314
+PT-0180,Jessica Miller,50,Female,Fracture,10036
+PT-0181,Daniel Khan,22,Male,Deep Vein Thrombosis,10022
+PT-0182,John Martinez,59,Male,Anemia,10065
+PT-0183,David Kim,64,Male,Bronchitis,10461
+PT-0184,Elizabeth Rodriguez,79,Female,Cancer Treatment,10016
+PT-0185,Arjun Williams,36,Male,Renal Failure,10028
+PT-0186,Jennifer Kumar,19,Female,Sepsis,10467
+PT-0187,Arjun Patel,51,Male,Deep Vein Thrombosis,10028
+PT-0188,Linda Davis,78,Female,Cardiac Arrest,10314
+PT-0189,Kavita Davis,26,Female,UTI,10010
+PT-0190,Linda Jones,23,Female,Pneumonia,10010
+PT-0191,Linda Brown,48,Female,Gastroenteritis,10044
+PT-0192,Sakura Patel,87,Female,Anemia,10301
+PT-0193,Sanjay Brown,80,Male,Cellulitis,10032
+PT-0194,Patricia Patel,45,Female,UTI,10040
+PT-0195,Amit Brown,65,Male,Gastroenteritis,10022
+PT-0196,Vikram Rodriguez,42,Male,Diabetes Complications,10040
+PT-0197,Richard Fernandez,20,Male,Pneumonia,10016
+PT-0198,David Tanaka,44,Male,Stroke,10467
+PT-0199,Wei Miller,47,Male,Hypertension Crisis,10044
+PT-0200,Thomas Jones,34,Male,Gastroenteritis,10003
+PT-0201,Michael Smith,34,Male,Cardiac Arrest,10022
+PT-0202,Wei Sharma,20,Male,COPD Exacerbation,10003
+PT-0203,David Singh,85,Male,Diabetes Complications,10023
+PT-0204,Sakura Patel,83,Female,Deep Vein Thrombosis,10036
+PT-0205,Aisha Davis,23,Female,Bronchitis,10010
+PT-0206,Mary Johnson,79,Female,Liver Disease,10032
+PT-0207,Mohammed Khan,27,Male,Stroke,10016
+PT-0208,John Jones,53,Male,Cellulitis,10301
+PT-0209,Fatima Fernandez,85,Female,Cancer Treatment,10040
+PT-0210,Linda Brown,88,Female,Appendicitis,10032
+PT-0211,Jessica Singh,61,Female,UTI,10028
+PT-0212,Linda Sharma,72,Female,Hypertension Crisis,10003
+PT-0213,Barbara Chen,26,Female,Stroke,10023
+PT-0214,Sanjay Brown,65,Male,Fracture,10467
+PT-0215,Wei Kim,89,Male,Hypertension Crisis,10036
+PT-0216,Ananya Singh,24,Female,Cancer Treatment,10314
+PT-0217,Ananya Brown,91,Female,Bronchitis,10075
+PT-0218,Mohammed Davis,31,Male,Asthma Attack,10467
+PT-0219,Linda Rodriguez,91,Female,Renal Failure,10032
+PT-0220,Hiroshi Rodriguez,21,Male,COPD Exacerbation,10003
+PT-0221,Priya Patel,18,Female,COPD Exacerbation,10044
+PT-0222,Jennifer Jones,21,Female,Stroke,10461
+PT-0223,Vikram Singh,76,Male,Hypertension Crisis,10065
+PT-0224,Karen Sharma,90,Female,Cellulitis,10023
+PT-0225,David Garcia,24,Male,Stroke,10003
+PT-0226,Maria Chen,74,Female,Anemia,10003
+PT-0227,Ali Brown,62,Male,Anemia,10036
+PT-0228,Elena Chen,85,Female,Cancer Treatment,10019
+PT-0229,Vikram Fernandez,25,Male,Cardiac Arrest,10075
+PT-0230,Susan Jones,50,Female,Cancer Treatment,10016
+PT-0231,James Chen,73,Male,COPD Exacerbation,10044
+PT-0232,Rosa Davis,82,Female,Gastroenteritis,10022
+PT-0233,Vikram Johnson,73,Male,Cardiac Arrest,10040
+PT-0234,Raj Tanaka,72,Male,Deep Vein Thrombosis,10028
+PT-0235,Karen Brown,69,Female,Cardiac Arrest,10016
+PT-0236,Hiroshi Khan,64,Male,Stroke,10032
+PT-0237,Joseph Singh,69,Male,Bronchitis,10023
+PT-0238,Karen Sharma,46,Female,Hypertension Crisis,10065
+PT-0239,Ali Brown,85,Male,Bronchitis,10075
+PT-0240,Ananya Jones,48,Female,Diabetes Complications,10044
+PT-0241,Susan Garcia,37,Female,Stroke,10065
+PT-0242,Sakura Tanaka,92,Female,UTI,10301
+PT-0243,Priya Jones,74,Female,Stroke,10452
+PT-0244,Karen Rodriguez,25,Female,Asthma Attack,10461
+PT-0245,Daniel Khan,75,Male,Pneumonia,10019
+PT-0246,Karen Williams,29,Female,Cellulitis,10314
+PT-0247,Sakura Tanaka,88,Female,Pneumonia,10040
+PT-0248,Raj Fernandez,78,Male,Bronchitis,10044
+PT-0249,Arjun Brown,61,Male,Stroke,10461
+PT-0250,Robert Davis,74,Male,UTI,10461
+PT-0251,Amit Patel,54,Male,Liver Disease,10032
+PT-0252,Kavita Johnson,60,Female,Stroke,10016
+PT-0253,Carlos Kumar,54,Male,Sepsis,10314
+PT-0254,Raj Williams,92,Male,Fracture,10022
+PT-0255,Fatima Jones,28,Female,Cancer Treatment,10467
+PT-0256,Priya Jones,85,Female,Stroke,10032
+PT-0257,Mary Patel,57,Female,COPD Exacerbation,10075
+PT-0258,Mei Miller,46,Female,Fracture,10044
+PT-0259,Daniel Brown,82,Male,Gastroenteritis,10461
+PT-0260,Raj Fernandez,34,Male,Cellulitis,10028
+PT-0261,William Garcia,39,Male,UTI,10019
+PT-0262,Ananya Davis,74,Female,Cellulitis,10010
+PT-0263,Jessica Kim,48,Female,Cancer Treatment,10452
+PT-0264,Amit Tanaka,74,Male,UTI,10010
+PT-0265,Aisha Wang,71,Female,COPD Exacerbation,10075
+PT-0266,Thomas Johnson,79,Male,Asthma Attack,10467
+PT-0267,Ali Brown,54,Male,Stroke,10065
+PT-0268,Sakura Wang,36,Female,Anemia,10023
+PT-0269,Arjun Patel,21,Male,Anemia,10019
+PT-0270,Aisha Patel,48,Female,Liver Disease,10023
+PT-0271,Jessica Smith,58,Female,Diabetes Complications,10016
+PT-0272,David Johnson,54,Male,Heart Failure,10044
+PT-0273,Sakura Fernandez,18,Female,Stroke,10001
+PT-0274,Susan Jones,88,Female,Cellulitis,10461
+PT-0275,Linda Martinez,48,Female,Cancer Treatment,10036
+PT-0276,Joseph Singh,76,Male,Stroke,10036
+PT-0277,Kavita Kim,20,Female,Bronchitis,10301
+PT-0278,David Martinez,72,Male,Cardiac Arrest,10314
+PT-0279,Jessica Tanaka,71,Female,COPD Exacerbation,10023
+PT-0280,Jennifer Wang,87,Female,Bronchitis,10461
+PT-0281,Vikram Chen,23,Male,Liver Disease,10022
+PT-0282,Mary Patel,26,Female,Asthma Attack,10128
+PT-0283,Wei Sharma,35,Male,Pneumonia,10022
+PT-0284,Elizabeth Khan,79,Female,COPD Exacerbation,10044
+PT-0285,Arjun Johnson,55,Male,Appendicitis,10019
+PT-0286,Robert Sharma,57,Male,Bronchitis,10028
+PT-0287,Sarah Johnson,42,Female,Cancer Treatment,10022
+PT-0288,Raj Rodriguez,33,Male,Asthma Attack,10032
+PT-0289,Sakura Kumar,61,Female,COPD Exacerbation,10452
+PT-0290,Ananya Wang,52,Female,Stroke,10032
+PT-0291,Sanjay Fernandez,41,Male,Gastroenteritis,10010
+PT-0292,Linda Williams,59,Female,Cancer Treatment,10010
+PT-0293,Kavita Singh,39,Female,UTI,10022
+PT-0294,Patricia Patel,73,Female,Sepsis,10019
+PT-0295,Vikram Patel,83,Male,COPD Exacerbation,10001
+PT-0296,Hiroshi Khan,22,Male,Fracture,10023
+PT-0297,Amit Patel,67,Male,Deep Vein Thrombosis,10019
+PT-0298,Arjun Patel,65,Male,UTI,10023
+PT-0299,Ali Patel,68,Male,Hypertension Crisis,10003
+PT-0300,Michael Smith,41,Male,Heart Failure,10461
+PT-0301,Rosa Brown,51,Female,Sepsis,10040
+PT-0302,Hiroshi Martinez,80,Male,Appendicitis,10036
+PT-0303,John Khan,40,Male,UTI,10023
+PT-0304,Ananya Williams,88,Female,Gastroenteritis,10010
+PT-0305,Elizabeth Garcia,64,Female,Bronchitis,10128
+PT-0306,Richard Jones,48,Male,Heart Failure,10001
+PT-0307,Rosa Tanaka,65,Female,UTI,10467
+PT-0308,Hiroshi Williams,26,Male,Cancer Treatment,10028
+PT-0309,Aisha Singh,70,Female,Deep Vein Thrombosis,10023
+PT-0310,Raj Williams,75,Male,UTI,10461
+PT-0311,Barbara Kim,41,Female,Fracture,10032
+PT-0312,Michael Wang,37,Male,Cancer Treatment,10065
+PT-0313,Raj Davis,62,Male,Bronchitis,10010
+PT-0314,Thomas Miller,88,Male,Sepsis,10044
+PT-0315,Kavita Kim,29,Female,Bronchitis,10065
+PT-0316,William Fernandez,61,Male,Deep Vein Thrombosis,10019
+PT-0317,John Johnson,91,Male,Sepsis,10075
+PT-0318,Kavita Smith,81,Female,Gastroenteritis,10010
+PT-0319,Mei Davis,69,Female,Cancer Treatment,10040
+PT-0320,Robert Garcia,74,Male,Anemia,10452
+PT-0321,Susan Sharma,36,Female,Hypertension Crisis,10016
+PT-0322,Fatima Jones,65,Female,Bronchitis,10467
+PT-0323,Raj Davis,77,Male,Diabetes Complications,10003
+PT-0324,Jessica Jones,30,Female,Pneumonia,10010
+PT-0325,Kavita Singh,49,Female,COPD Exacerbation,10016
+PT-0326,Susan Garcia,81,Female,Bronchitis,10040
+PT-0327,Karen Chen,20,Female,Stroke,10028
+PT-0328,Jessica Miller,92,Female,Asthma Attack,10019
+PT-0329,Daniel Chen,78,Male,Cancer Treatment,10467
+PT-0330,Michael Singh,35,Male,Sepsis,10022
+PT-0331,Ananya Johnson,69,Female,Pneumonia,10301
+PT-0332,Amit Kim,54,Male,Stroke,10028
+PT-0333,Rosa Rodriguez,33,Female,Fracture,10036
+PT-0334,Ananya Sharma,89,Female,Asthma Attack,10044
+PT-0335,Hiroshi Wang,69,Male,Bronchitis,10019
+PT-0336,Robert Jones,60,Male,Heart Failure,10461
+PT-0337,Barbara Fernandez,83,Female,Fracture,10016
+PT-0338,Elizabeth Kumar,56,Female,Deep Vein Thrombosis,10016
+PT-0339,Elena Martinez,78,Female,Cardiac Arrest,10022
+PT-0340,Linda Singh,92,Female,Cancer Treatment,10001
+PT-0341,Sarah Tanaka,91,Female,Renal Failure,10019
+PT-0342,Elizabeth Wang,66,Female,Fracture,10128
+PT-0343,Wei Brown,42,Male,Cardiac Arrest,10040
+PT-0344,Maria Jones,70,Female,Appendicitis,10032
+PT-0345,Patricia Jones,84,Female,Appendicitis,10467
+PT-0346,Mei Wang,66,Female,Hypertension Crisis,10065
+PT-0347,Rosa Sharma,87,Female,Asthma Attack,10003
+PT-0348,Susan Davis,53,Female,Gastroenteritis,10010
+PT-0349,Daniel Martinez,44,Male,Heart Failure,10016
+PT-0350,Ananya Kim,53,Female,Cancer Treatment,10036
+PT-0351,Fatima Patel,36,Female,Cancer Treatment,10019
+PT-0352,Jennifer Patel,74,Female,Sepsis,10452
+PT-0353,Richard Kim,52,Male,Gastroenteritis,10003
+PT-0354,Michael Fernandez,48,Male,Renal Failure,10019
+PT-0355,Joseph Johnson,30,Male,Anemia,10016
+PT-0356,Linda Jones,18,Female,Gastroenteritis,10065
+PT-0357,Mei Chen,43,Female,Cancer Treatment,10016
+PT-0358,Patricia Williams,91,Female,Renal Failure,10467
+PT-0359,William Singh,40,Male,Pneumonia,10028
+PT-0360,Elizabeth Martinez,22,Female,Cardiac Arrest,10010
+PT-0361,Raj Martinez,76,Male,Gastroenteritis,10461
+PT-0362,Barbara Wang,77,Female,Sepsis,10075
+PT-0363,Raj Garcia,76,Male,Sepsis,10065
+PT-0364,Raj Martinez,90,Male,Appendicitis,10065
+PT-0365,Maria Wang,59,Female,Stroke,10028
+PT-0366,William Jones,79,Male,Hypertension Crisis,10128
+PT-0367,Thomas Kumar,48,Male,UTI,10003
+PT-0368,Karen Tanaka,91,Female,Cardiac Arrest,10003
+PT-0369,Jessica Johnson,33,Female,UTI,10010
+PT-0370,Vikram Wang,57,Male,Diabetes Complications,10010
+PT-0371,Kavita Davis,46,Female,Fracture,10452
+PT-0372,Arjun Fernandez,65,Male,Anemia,10467
+PT-0373,Rosa Miller,49,Female,Cellulitis,10023
+PT-0374,Aisha Patel,27,Female,Deep Vein Thrombosis,10036
+PT-0375,Carlos Wang,43,Male,Deep Vein Thrombosis,10467
+PT-0376,William Sharma,84,Male,UTI,10036
+PT-0377,Wei Chen,29,Male,Bronchitis,10040
+PT-0378,Arjun Jones,83,Male,Anemia,10040
+PT-0379,Carlos Khan,57,Male,Cardiac Arrest,10028
+PT-0380,Mary Miller,92,Female,Stroke,10019
+PT-0381,Ananya Williams,87,Female,Pneumonia,10023
+PT-0382,Patricia Martinez,70,Female,COPD Exacerbation,10044
+PT-0383,Ananya Kumar,75,Female,Liver Disease,10028
+PT-0384,Carlos Jones,62,Male,Diabetes Complications,10065
+PT-0385,Aisha Jones,46,Female,Cardiac Arrest,10001
+PT-0386,Sakura Kim,72,Female,Gastroenteritis,10028
+PT-0387,Joseph Khan,62,Male,Fracture,10003
+PT-0388,Michael Johnson,71,Male,Cellulitis,10001
+PT-0389,Richard Williams,30,Male,Cellulitis,10019
+PT-0390,Kavita Johnson,49,Female,Pneumonia,10028
+PT-0391,Jessica Kim,45,Female,Pneumonia,10044
+PT-0392,Jessica Tanaka,58,Female,Deep Vein Thrombosis,10314
+PT-0393,Jessica Martinez,36,Female,Bronchitis,10128
+PT-0394,Karen Rodriguez,25,Female,Gastroenteritis,10301
+PT-0395,Sanjay Kim,81,Male,Pneumonia,10022
+PT-0396,Aisha Sharma,71,Female,Anemia,10044
+PT-0397,Fatima Garcia,86,Female,Heart Failure,10128
+PT-0398,Daniel Jones,77,Male,Pneumonia,10467
+PT-0399,Maria Kim,85,Female,Fracture,10028
+PT-0400,Thomas Miller,60,Male,Stroke,10040
+PT-0401,Jennifer Kim,42,Female,Pneumonia,10003
+PT-0402,Kavita Fernandez,23,Female,Stroke,10075
+PT-0403,Mohammed Miller,60,Male,Cancer Treatment,10001
+PT-0404,Richard Brown,79,Male,Renal Failure,10314
+PT-0405,Vikram Davis,88,Male,Hypertension Crisis,10010
+PT-0406,Sakura Kim,63,Female,Cancer Treatment,10003
+PT-0407,Aisha Chen,77,Female,Diabetes Complications,10452
+PT-0408,Susan Patel,58,Female,Anemia,10019
+PT-0409,David Smith,51,Male,Gastroenteritis,10301
+PT-0410,Karen Jones,43,Female,Hypertension Crisis,10128
+PT-0411,Elena Davis,81,Female,Gastroenteritis,10016
+PT-0412,Mei Chen,76,Female,COPD Exacerbation,10022
+PT-0413,David Kim,80,Male,COPD Exacerbation,10467
+PT-0414,Ali Johnson,27,Male,Pneumonia,10001
+PT-0415,Barbara Davis,26,Female,Fracture,10001
+PT-0416,Ali Khan,65,Male,Pneumonia,10314
+PT-0417,Mei Smith,18,Female,Gastroenteritis,10467
+PT-0418,Mary Smith,85,Female,Sepsis,10467
+PT-0419,Mary Wang,73,Female,COPD Exacerbation,10036
+PT-0420,Ali Jones,48,Male,Appendicitis,10314
+PT-0421,Ananya Rodriguez,68,Female,Stroke,10022
+PT-0422,Sakura Tanaka,49,Female,Renal Failure,10010
+PT-0423,Robert Williams,69,Male,Liver Disease,10028
+PT-0424,Patricia Smith,39,Female,Stroke,10452
+PT-0425,Priya Tanaka,30,Female,Bronchitis,10019
+PT-0426,Richard Tanaka,78,Male,Sepsis,10019
+PT-0427,Thomas Kim,90,Male,Pneumonia,10065
+PT-0428,Mary Miller,36,Female,Liver Disease,10023
+PT-0429,Elizabeth Tanaka,48,Female,Deep Vein Thrombosis,10028
+PT-0430,Fatima Jones,28,Female,Bronchitis,10022
+PT-0431,Michael Singh,47,Male,Stroke,10016
+PT-0432,Priya Smith,52,Female,UTI,10452
+PT-0433,Amit Kim,66,Male,Anemia,10065
+PT-0434,Jennifer Fernandez,55,Female,Renal Failure,10023
+PT-0435,Thomas Jones,66,Male,Fracture,10028
+PT-0436,Ananya Brown,29,Female,Cardiac Arrest,10010
+PT-0437,Ananya Rodriguez,31,Female,Fracture,10023
+PT-0438,Sanjay Khan,89,Male,Gastroenteritis,10461
+PT-0439,Linda Smith,29,Female,Asthma Attack,10467
+PT-0440,Hiroshi Fernandez,59,Male,Liver Disease,10001
+PT-0441,Maria Kumar,28,Female,Gastroenteritis,10128
+PT-0442,Vikram Garcia,35,Male,Sepsis,10010
+PT-0443,Mei Jones,26,Female,COPD Exacerbation,10032
+PT-0444,Maria Martinez,79,Female,Stroke,10022
+PT-0445,Jessica Chen,43,Female,UTI,10036
+PT-0446,Daniel Smith,68,Male,Hypertension Crisis,10314
+PT-0447,Priya Khan,60,Female,Anemia,10314
+PT-0448,Daniel Sharma,43,Male,Heart Failure,10016
+PT-0449,Vikram Sharma,55,Male,Heart Failure,10301
+PT-0450,Raj Kumar,53,Male,Liver Disease,10022
+PT-0451,Wei Miller,87,Male,COPD Exacerbation,10467
+PT-0452,Arjun Miller,74,Male,Cancer Treatment,10023
+PT-0453,Mei Jones,56,Female,Renal Failure,10003
+PT-0454,Sanjay Kumar,27,Male,UTI,10314
+PT-0455,Elena Kumar,86,Female,Bronchitis,10032
+PT-0456,Amit Kim,28,Male,Diabetes Complications,10128
+PT-0457,Elizabeth Fernandez,23,Female,Deep Vein Thrombosis,10028
+PT-0458,Maria Brown,19,Female,Diabetes Complications,10003
+PT-0459,Ali Wang,89,Male,Deep Vein Thrombosis,10301
+PT-0460,Arjun Patel,68,Male,UTI,10301
+PT-0461,Amit Smith,79,Male,Diabetes Complications,10010
+PT-0462,Jennifer Brown,36,Female,Asthma Attack,10010
+PT-0463,Sakura Miller,84,Female,Heart Failure,10022
+PT-0464,Linda Khan,75,Female,Hypertension Crisis,10023
+PT-0465,Patricia Brown,20,Female,Hypertension Crisis,10036
+PT-0466,Joseph Wang,40,Male,Gastroenteritis,10065
+PT-0467,Rosa Singh,77,Female,Renal Failure,10028
+PT-0468,William Singh,68,Male,Cardiac Arrest,10314
+PT-0469,Arjun Tanaka,72,Male,Liver Disease,10001
+PT-0470,Richard Rodriguez,26,Male,Deep Vein Thrombosis,10036
+PT-0471,Amit Sharma,43,Male,UTI,10036
+PT-0472,Mei Wang,58,Female,Cellulitis,10028
+PT-0473,Elena Brown,62,Female,Asthma Attack,10040
+PT-0474,Daniel Fernandez,28,Male,Fracture,10016
+PT-0475,Joseph Martinez,32,Male,COPD Exacerbation,10022
+PT-0476,Ali Kumar,71,Male,Cellulitis,10044
+PT-0477,Maria Garcia,80,Female,Gastroenteritis,10065
+PT-0478,Mohammed Martinez,35,Male,COPD Exacerbation,10016
+PT-0479,Kavita Johnson,63,Female,Cardiac Arrest,10452
+PT-0480,Richard Kumar,89,Male,Bronchitis,10452
+PT-0481,Mei Singh,74,Female,Heart Failure,10065
+PT-0482,Wei Smith,46,Male,Cancer Treatment,10019
+PT-0483,Jessica Kim,54,Female,COPD Exacerbation,10040
+PT-0484,Rosa Wang,32,Female,Deep Vein Thrombosis,10036
+PT-0485,Rosa Patel,87,Female,Pneumonia,10040
+PT-0486,Sanjay Brown,49,Male,Cancer Treatment,10019
+PT-0487,Sarah Patel,29,Female,UTI,10036
+PT-0488,Richard Tanaka,62,Male,Cellulitis,10032
+PT-0489,Hiroshi Jones,44,Male,Appendicitis,10019
+PT-0490,Rosa Rodriguez,86,Female,COPD Exacerbation,10016
+PT-0491,Karen Tanaka,52,Female,Bronchitis,10036
+PT-0492,Sanjay Johnson,53,Male,Fracture,10044
+PT-0493,David Sharma,49,Male,Liver Disease,10452
+PT-0494,Wei Rodriguez,71,Male,Liver Disease,10040
+PT-0495,John Kumar,83,Male,Sepsis,10022
+PT-0496,Mei Sharma,92,Female,Cardiac Arrest,10023
+PT-0497,Ananya Williams,86,Female,Liver Disease,10075
+PT-0498,Susan Chen,52,Female,Hypertension Crisis,10010
+PT-0499,Rosa Tanaka,34,Female,Deep Vein Thrombosis,10452
+PT-0500,Patricia Johnson,30,Female,UTI,10001
+PT-0501,William Khan,76,Male,Cardiac Arrest,10032
+PT-0502,David Martinez,38,Male,Sepsis,10023
+PT-0503,Sarah Williams,65,Female,COPD Exacerbation,10019
+PT-0504,Karen Davis,72,Female,Stroke,10036
+PT-0505,Richard Chen,27,Male,Fracture,10301
+PT-0506,Ali Khan,19,Male,Cardiac Arrest,10016
+PT-0507,Sanjay Jones,79,Male,Stroke,10128
+PT-0508,Jennifer Brown,31,Female,Hypertension Crisis,10022
+PT-0509,Barbara Kumar,35,Female,Fracture,10023
+PT-0510,Hiroshi Garcia,74,Male,Asthma Attack,10075
+PT-0511,Sanjay Fernandez,74,Male,Appendicitis,10023
+PT-0512,David Brown,67,Male,Asthma Attack,10032
+PT-0513,Barbara Davis,53,Female,Stroke,10128
+PT-0514,Mary Martinez,44,Female,Bronchitis,10314
+PT-0515,Vikram Martinez,24,Male,Renal Failure,10452
+PT-0516,Linda Davis,81,Female,Cellulitis,10023
+PT-0517,Amit Sharma,34,Male,Liver Disease,10301
+PT-0518,Ananya Kim,40,Female,Heart Failure,10023
+PT-0519,Wei Williams,19,Male,Sepsis,10075
+PT-0520,Robert Kumar,82,Male,Cancer Treatment,10461
+PT-0521,Maria Kumar,28,Female,Gastroenteritis,10467
+PT-0522,Thomas Williams,57,Male,Stroke,10461
+PT-0523,David Kim,59,Male,Liver Disease,10301
+PT-0524,Daniel Singh,48,Male,Pneumonia,10128
+PT-0525,Sanjay Brown,76,Male,Cellulitis,10314
+PT-0526,Daniel Garcia,33,Male,Cardiac Arrest,10044
+PT-0527,William Chen,62,Male,Bronchitis,10461
+PT-0528,Elizabeth Patel,34,Female,Sepsis,10036
+PT-0529,Raj Singh,52,Male,Bronchitis,10023
+PT-0530,Elena Williams,81,Female,UTI,10461
+PT-0531,Patricia Chen,90,Female,COPD Exacerbation,10022
+PT-0532,Thomas Brown,91,Male,Diabetes Complications,10128
+PT-0533,Robert Smith,49,Male,Pneumonia,10452
+PT-0534,Fatima Jones,40,Female,Pneumonia,10467
+PT-0535,Jessica Sharma,49,Female,Anemia,10016
+PT-0536,Jennifer Tanaka,65,Female,Diabetes Complications,10461
+PT-0537,William Davis,84,Male,Pneumonia,10028
+PT-0538,Arjun Martinez,57,Male,Hypertension Crisis,10023
+PT-0539,Mary Patel,43,Female,Cancer Treatment,10301
+PT-0540,Kavita Davis,77,Female,Asthma Attack,10301
+PT-0541,Susan Kim,49,Female,Fracture,10001
+PT-0542,Mary Davis,87,Female,Asthma Attack,10001
+PT-0543,Mary Kumar,57,Female,Diabetes Complications,10075
+PT-0544,Sanjay Chen,25,Male,Fracture,10003
+PT-0545,Robert Davis,84,Male,Anemia,10022
+PT-0546,Jennifer Tanaka,30,Female,Bronchitis,10044
+PT-0547,Jennifer Tanaka,90,Female,Pneumonia,10032
+PT-0548,Joseph Martinez,51,Male,Hypertension Crisis,10028
+PT-0549,Priya Khan,52,Female,Renal Failure,10023
+PT-0550,David Tanaka,31,Male,Fracture,10036
+PT-0551,Arjun Khan,58,Male,Anemia,10036
+PT-0552,Susan Khan,57,Female,UTI,10003
+PT-0553,John Garcia,56,Male,Cellulitis,10019
+PT-0554,Raj Jones,29,Male,Renal Failure,10022
+PT-0555,Aisha Johnson,56,Female,Sepsis,10065
+PT-0556,Vikram Khan,89,Male,Gastroenteritis,10128
+PT-0557,Arjun Brown,35,Male,Diabetes Complications,10001
+PT-0558,Joseph Jones,43,Male,Liver Disease,10022
+PT-0559,Wei Tanaka,51,Male,Stroke,10001
+PT-0560,Richard Khan,34,Male,Stroke,10016
+PT-0561,Robert Khan,24,Male,COPD Exacerbation,10301
+PT-0562,Fatima Chen,21,Female,Liver Disease,10032
+PT-0563,Amit Miller,41,Male,Sepsis,10003
+PT-0564,Barbara Johnson,49,Female,Cancer Treatment,10452
+PT-0565,Rosa Chen,25,Female,Stroke,10003
+PT-0566,Barbara Singh,43,Female,Bronchitis,10128
+PT-0567,Vikram Patel,79,Male,Gastroenteritis,10452
+PT-0568,Elena Wang,59,Female,Liver Disease,10003
+PT-0569,James Sharma,46,Male,Cardiac Arrest,10003
+PT-0570,Mohammed Wang,63,Male,Deep Vein Thrombosis,10128
+PT-0571,Michael Davis,48,Male,Sepsis,10467
+PT-0572,Joseph Tanaka,67,Male,Asthma Attack,10065
+PT-0573,Joseph Tanaka,58,Male,Asthma Attack,10301
+PT-0574,Amit Tanaka,90,Male,Fracture,10301
+PT-0575,Mohammed Kim,57,Male,COPD Exacerbation,10452
+PT-0576,John Johnson,47,Male,Cellulitis,10128
+PT-0577,Ali Chen,18,Male,Hypertension Crisis,10314
+PT-0578,David Sharma,40,Male,Hypertension Crisis,10019
+PT-0579,David Tanaka,36,Male,Diabetes Complications,10461
+PT-0580,Jennifer Patel,68,Female,Deep Vein Thrombosis,10036
+PT-0581,Karen Sharma,35,Female,COPD Exacerbation,10032
+PT-0582,Priya Garcia,89,Female,Cellulitis,10022
+PT-0583,Wei Garcia,66,Male,Cancer Treatment,10010
+PT-0584,William Smith,91,Male,Liver Disease,10301
+PT-0585,William Fernandez,58,Male,Cellulitis,10128
+PT-0586,Mohammed Jones,60,Male,Stroke,10128
+PT-0587,Priya Garcia,29,Female,Hypertension Crisis,10040
+PT-0588,Thomas Miller,49,Male,Stroke,10022
+PT-0589,Linda Smith,24,Female,Liver Disease,10040
+PT-0590,Elizabeth Singh,81,Female,Liver Disease,10022
+PT-0591,Linda Chen,91,Female,Renal Failure,10065
+PT-0592,Jennifer Johnson,55,Female,Cardiac Arrest,10016
+PT-0593,Linda Williams,61,Female,COPD Exacerbation,10028
+PT-0594,John Kim,29,Male,Hypertension Crisis,10314
+PT-0595,Mary Singh,39,Female,Cellulitis,10032
+PT-0596,Robert Brown,60,Male,Appendicitis,10075
+PT-0597,Rosa Kim,51,Female,Cancer Treatment,10010
+PT-0598,Michael Johnson,68,Male,Deep Vein Thrombosis,10467
+PT-0599,Barbara Johnson,64,Female,Cardiac Arrest,10032
+PT-0600,Daniel Fernandez,79,Male,Appendicitis,10036
+PT-0601,Richard Garcia,55,Male,Stroke,10452
+PT-0602,Daniel Kumar,78,Male,Heart Failure,10003
+PT-0603,Carlos Kumar,41,Male,Asthma Attack,10028
+PT-0604,Elizabeth Khan,23,Female,Sepsis,10040
+PT-0605,Sarah Davis,52,Female,Deep Vein Thrombosis,10019
+PT-0606,Michael Williams,62,Male,Gastroenteritis,10032
+PT-0607,Carlos Johnson,67,Male,Bronchitis,10032
+PT-0608,Elena Davis,78,Female,Cancer Treatment,10023
+PT-0609,Patricia Wang,91,Female,Bronchitis,10301
+PT-0610,Michael Khan,40,Male,COPD Exacerbation,10075
+PT-0611,David Johnson,72,Male,Stroke,10032
+PT-0612,David Fernandez,51,Male,Hypertension Crisis,10023
+PT-0613,Vikram Kim,68,Male,Gastroenteritis,10016
+PT-0614,Aisha Khan,19,Female,Cellulitis,10301
+PT-0615,Linda Singh,37,Female,Fracture,10301
+PT-0616,Michael Tanaka,30,Male,Cancer Treatment,10467
+PT-0617,Maria Rodriguez,67,Female,Heart Failure,10301
+PT-0618,Patricia Garcia,53,Female,Liver Disease,10044
+PT-0619,Patricia Kumar,60,Female,Renal Failure,10019
+PT-0620,Sarah Patel,20,Female,Hypertension Crisis,10010
+PT-0621,Sarah Chen,30,Female,Renal Failure,10044
+PT-0622,Sakura Sharma,52,Female,Anemia,10314
+PT-0623,Richard Khan,45,Male,Anemia,10452
+PT-0624,Patricia Wang,38,Female,Stroke,10010
+PT-0625,Barbara Wang,90,Female,Cardiac Arrest,10065
+PT-0626,Richard Johnson,49,Male,Pneumonia,10040
+PT-0627,Amit Miller,53,Male,Asthma Attack,10040
+PT-0628,Linda Smith,48,Female,Asthma Attack,10452
+PT-0629,Elizabeth Chen,88,Female,Asthma Attack,10022
+PT-0630,Thomas Williams,54,Male,Cardiac Arrest,10028
+PT-0631,William Tanaka,45,Male,Renal Failure,10128
+PT-0632,Thomas Singh,83,Male,Cardiac Arrest,10001
+PT-0633,Barbara Garcia,19,Female,Renal Failure,10003
+PT-0634,Sarah Singh,66,Female,Asthma Attack,10040
+PT-0635,Susan Khan,56,Female,Bronchitis,10314
+PT-0636,Elena Brown,18,Female,Bronchitis,10022
+PT-0637,Karen Brown,79,Female,Stroke,10016
+PT-0638,Priya Rodriguez,51,Female,Cancer Treatment,10075
+PT-0639,Ali Davis,25,Male,Cellulitis,10028
+PT-0640,Barbara Smith,81,Female,Cancer Treatment,10003
+PT-0641,Fatima Kumar,22,Female,Deep Vein Thrombosis,10301
+PT-0642,Raj Davis,86,Male,Heart Failure,10022
+PT-0643,Elizabeth Kim,41,Female,Cancer Treatment,10036
+PT-0644,Barbara Rodriguez,89,Female,COPD Exacerbation,10016
+PT-0645,Joseph Patel,46,Male,Cancer Treatment,10032
+PT-0646,Ananya Rodriguez,92,Female,Cancer Treatment,10040
+PT-0647,Mohammed Johnson,92,Male,Deep Vein Thrombosis,10314
+PT-0648,Mohammed Miller,82,Male,Diabetes Complications,10028
+PT-0649,Maria Johnson,37,Female,Fracture,10075
+PT-0650,Maria Tanaka,76,Female,Fracture,10016
+PT-0651,John Chen,60,Male,COPD Exacerbation,10016
+PT-0652,James Khan,53,Male,Appendicitis,10065
+PT-0653,Mohammed Williams,34,Male,Cellulitis,10032
+PT-0654,Fatima Singh,79,Female,Liver Disease,10001
+PT-0655,Carlos Miller,65,Male,Cardiac Arrest,10016
+PT-0656,James Smith,49,Male,Renal Failure,10022
+PT-0657,Barbara Brown,67,Female,Bronchitis,10301
+PT-0658,Elizabeth Williams,23,Female,Cancer Treatment,10010
+PT-0659,Aisha Fernandez,85,Female,Hypertension Crisis,10032
+PT-0660,Raj Chen,63,Male,Appendicitis,10065
+PT-0661,Mary Davis,46,Female,Fracture,10075
+PT-0662,Wei Wang,39,Male,Diabetes Complications,10022
+PT-0663,Vikram Rodriguez,86,Male,Cellulitis,10019
+PT-0664,Michael Smith,24,Male,Diabetes Complications,10032
+PT-0665,Fatima Brown,88,Female,Sepsis,10452
+PT-0666,Richard Smith,56,Male,Anemia,10036
+PT-0667,Kavita Fernandez,35,Female,Anemia,10036
+PT-0668,Daniel Brown,31,Male,Heart Failure,10075
+PT-0669,Thomas Wang,43,Male,Asthma Attack,10032
+PT-0670,Elizabeth Johnson,88,Female,Heart Failure,10075
+PT-0671,Priya Davis,18,Female,Cardiac Arrest,10023
+PT-0672,Wei Chen,37,Male,Stroke,10461
+PT-0673,Michael Rodriguez,47,Male,UTI,10010
+PT-0674,Sakura Johnson,30,Female,COPD Exacerbation,10019
+PT-0675,Ananya Sharma,72,Female,Diabetes Complications,10036
+PT-0676,James Jones,39,Male,Hypertension Crisis,10022
+PT-0677,Kavita Rodriguez,29,Female,Asthma Attack,10016
+PT-0678,Michael Kumar,69,Male,UTI,10003
+PT-0679,Mei Singh,39,Female,Diabetes Complications,10044
+PT-0680,William Brown,71,Male,Deep Vein Thrombosis,10452
+PT-0681,Elizabeth Fernandez,66,Female,Asthma Attack,10314
+PT-0682,David Chen,80,Male,Diabetes Complications,10032
+PT-0683,Patricia Williams,51,Female,Hypertension Crisis,10001
+PT-0684,Raj Wang,84,Male,Cellulitis,10036
+PT-0685,Jessica Chen,62,Female,Liver Disease,10044
+PT-0686,James Garcia,82,Male,Heart Failure,10452
+PT-0687,John Chen,59,Male,Renal Failure,10016
+PT-0688,Patricia Wang,46,Female,Gastroenteritis,10028
+PT-0689,Jessica Williams,76,Female,UTI,10301
+PT-0690,Jennifer Chen,75,Female,Hypertension Crisis,10036
+PT-0691,Mary Brown,69,Female,Anemia,10019
+PT-0692,John Fernandez,56,Male,Bronchitis,10467
+PT-0693,Arjun Sharma,64,Male,Pneumonia,10128
+PT-0694,Priya Kim,78,Female,Asthma Attack,10040
+PT-0695,Michael Davis,18,Male,Hypertension Crisis,10022
+PT-0696,Rosa Wang,65,Female,Diabetes Complications,10019
+PT-0697,Mohammed Jones,70,Male,Diabetes Complications,10003
+PT-0698,Richard Brown,68,Male,Appendicitis,10040
+PT-0699,Raj Brown,71,Male,Pneumonia,10301
+PT-0700,Arjun Khan,82,Male,Fracture,10452
+PT-0701,Ali Johnson,88,Male,Anemia,10301
+PT-0702,Aisha Garcia,92,Female,COPD Exacerbation,10044
+PT-0703,Vikram Fernandez,59,Male,Bronchitis,10028
+PT-0704,Kavita Davis,53,Female,Liver Disease,10016
+PT-0705,Sakura Jones,35,Female,Anemia,10314
+PT-0706,Rosa Sharma,88,Female,Appendicitis,10075
+PT-0707,Hiroshi Martinez,62,Male,Fracture,10065
+PT-0708,Linda Patel,89,Female,Heart Failure,10301
+PT-0709,Rosa Martinez,72,Female,Cardiac Arrest,10461
+PT-0710,James Kumar,36,Male,Pneumonia,10019
+PT-0711,Thomas Garcia,54,Male,Sepsis,10044
+PT-0712,Daniel Miller,87,Male,Pneumonia,10022
+PT-0713,Linda Fernandez,89,Female,Renal Failure,10467
+PT-0714,Jessica Wang,54,Female,Pneumonia,10028
+PT-0715,Maria Sharma,88,Female,Pneumonia,10001
+PT-0716,Susan Fernandez,74,Female,Renal Failure,10022
+PT-0717,Richard Martinez,75,Male,COPD Exacerbation,10023
+PT-0718,William Wang,33,Male,Liver Disease,10019
+PT-0719,Sarah Kim,51,Female,Fracture,10065
+PT-0720,Mary Sharma,77,Female,Fracture,10019
+PT-0721,Raj Fernandez,24,Male,Cellulitis,10010
+PT-0722,Elena Kim,63,Female,Stroke,10016
+PT-0723,William Wang,26,Male,Bronchitis,10065
+PT-0724,Rosa Kim,69,Female,Stroke,10022
+PT-0725,Richard Sharma,60,Male,Asthma Attack,10010
+PT-0726,Hiroshi Wang,78,Male,Gastroenteritis,10001
+PT-0727,Amit Khan,48,Male,Cellulitis,10314
+PT-0728,Robert Sharma,66,Male,Diabetes Complications,10028
+PT-0729,Rosa Martinez,21,Female,Bronchitis,10022
+PT-0730,Mei Johnson,55,Female,Appendicitis,10016
+PT-0731,Michael Garcia,86,Male,Gastroenteritis,10001
+PT-0732,Richard Miller,72,Male,Diabetes Complications,10075
+PT-0733,Jennifer Jones,21,Female,UTI,10016
+PT-0734,John Williams,24,Male,COPD Exacerbation,10003
+PT-0735,Wei Davis,51,Male,Anemia,10028
+PT-0736,Fatima Singh,58,Female,Cardiac Arrest,10028
+PT-0737,Carlos Smith,26,Male,Deep Vein Thrombosis,10019
+PT-0738,Amit Wang,31,Male,Cancer Treatment,10010
+PT-0739,Daniel Khan,66,Male,Liver Disease,10001
+PT-0740,Elizabeth Kim,46,Female,Fracture,10028
+PT-0741,Barbara Martinez,65,Female,Cardiac Arrest,10467
+PT-0742,Michael Johnson,18,Male,Deep Vein Thrombosis,10314
+PT-0743,Rosa Kim,28,Female,Cancer Treatment,10075
+PT-0744,Susan Singh,83,Female,Fracture,10065
+PT-0745,Joseph Fernandez,50,Male,Appendicitis,10036
+PT-0746,Wei Johnson,88,Male,UTI,10467
+PT-0747,Daniel Williams,50,Male,Diabetes Complications,10075
+PT-0748,Priya Patel,34,Female,Renal Failure,10036
+PT-0749,Kavita Williams,42,Female,Hypertension Crisis,10452
+PT-0750,Priya Fernandez,57,Female,Deep Vein Thrombosis,10044
+PT-0751,Priya Singh,39,Female,Cardiac Arrest,10016
+PT-0752,Joseph Singh,53,Male,Asthma Attack,10044
+PT-0753,Mei Khan,75,Female,Asthma Attack,10010
+PT-0754,Rosa Brown,40,Female,Cellulitis,10023
+PT-0755,Barbara Kim,43,Female,Sepsis,10023
+PT-0756,James Wang,21,Male,Deep Vein Thrombosis,10301
+PT-0757,Elena Miller,22,Female,Gastroenteritis,10003
+PT-0758,Barbara Patel,68,Female,Renal Failure,10301
+PT-0759,Barbara Khan,82,Female,Bronchitis,10023
+PT-0760,Ananya Wang,19,Female,Renal Failure,10314
+PT-0761,Ali Jones,75,Male,COPD Exacerbation,10065
+PT-0762,Mohammed Patel,23,Male,Renal Failure,10452
+PT-0763,John Rodriguez,65,Male,Renal Failure,10019
+PT-0764,Ali Patel,67,Male,Heart Failure,10040
+PT-0765,Robert Sharma,31,Male,Bronchitis,10003
+PT-0766,Elena Kim,90,Female,COPD Exacerbation,10028
+PT-0767,Ananya Tanaka,27,Female,Bronchitis,10003
+PT-0768,Jessica Wang,69,Female,Asthma Attack,10022
+PT-0769,Mei Fernandez,18,Female,Bronchitis,10044
+PT-0770,Elizabeth Davis,27,Female,Bronchitis,10003
+PT-0771,David Garcia,38,Male,Asthma Attack,10314
+PT-0772,Joseph Singh,60,Male,Diabetes Complications,10452
+PT-0773,Mei Miller,38,Female,Anemia,10001
+PT-0774,Robert Jones,91,Male,Deep Vein Thrombosis,10065
+PT-0775,Ali Johnson,91,Male,Fracture,10019
+PT-0776,Thomas Garcia,84,Male,Liver Disease,10314
+PT-0777,Daniel Williams,45,Male,UTI,10314
+PT-0778,Mei Garcia,46,Female,Anemia,10314
+PT-0779,Wei Garcia,83,Male,Sepsis,10065
+PT-0780,Sakura Fernandez,26,Female,Renal Failure,10028
+PT-0781,Barbara Brown,20,Female,Appendicitis,10461
+PT-0782,Barbara Fernandez,30,Female,COPD Exacerbation,10452
+PT-0783,Carlos Wang,33,Male,Stroke,10452
+PT-0784,Hiroshi Kim,18,Male,Anemia,10461
+PT-0785,Ananya Johnson,85,Female,Anemia,10128
+PT-0786,Fatima Patel,91,Female,Diabetes Complications,10032
+PT-0787,Thomas Chen,47,Male,Stroke,10010
+PT-0788,Sarah Miller,18,Female,Cardiac Arrest,10301
+PT-0789,Ali Smith,66,Male,Appendicitis,10016
+PT-0790,Ananya Brown,37,Female,Anemia,10301
+PT-0791,Sarah Kim,72,Female,Deep Vein Thrombosis,10022
+PT-0792,Fatima Miller,70,Female,Gastroenteritis,10467
+PT-0793,Elizabeth Patel,89,Female,Gastroenteritis,10452
+PT-0794,Karen Tanaka,62,Female,Liver Disease,10044
+PT-0795,Joseph Khan,38,Male,Diabetes Complications,10075
+PT-0796,Priya Kim,24,Female,COPD Exacerbation,10028
+PT-0797,John Jones,78,Male,Cellulitis,10032
+PT-0798,John Rodriguez,46,Male,Asthma Attack,10023
+PT-0799,Vikram Kumar,84,Male,Cancer Treatment,10314
+PT-0800,William Chen,74,Male,Cardiac Arrest,10075
+PT-0801,Susan Johnson,83,Female,Bronchitis,10128
+PT-0802,Robert Patel,48,Male,Cardiac Arrest,10065
+PT-0803,Thomas Kumar,63,Male,Liver Disease,10028
+PT-0804,Ali Smith,26,Male,Stroke,10467
+PT-0805,Rosa Tanaka,62,Female,Asthma Attack,10003
+PT-0806,Hiroshi Miller,76,Male,Liver Disease,10301
+PT-0807,Thomas Garcia,70,Male,Bronchitis,10036
+PT-0808,Ali Martinez,61,Male,Diabetes Complications,10461
+PT-0809,Rosa Tanaka,50,Female,UTI,10028
+PT-0810,Jessica Sharma,76,Female,UTI,10301
+PT-0811,Mohammed Brown,51,Male,Stroke,10028
+PT-0812,Joseph Sharma,70,Male,Asthma Attack,10461
+PT-0813,Thomas Davis,54,Male,Stroke,10028
+PT-0814,Jennifer Kim,40,Female,Heart Failure,10016
+PT-0815,Susan Tanaka,52,Female,COPD Exacerbation,10075
+PT-0816,Susan Davis,48,Female,Sepsis,10075
+PT-0817,Richard Davis,63,Male,Fracture,10036
+PT-0818,John Chen,18,Male,Gastroenteritis,10019
+PT-0819,Ananya Fernandez,58,Female,Heart Failure,10301
+PT-0820,Mei Garcia,83,Female,Sepsis,10028
+PT-0821,Wei Jones,24,Male,Bronchitis,10032
+PT-0822,Rosa Johnson,82,Female,Asthma Attack,10028
+PT-0823,Arjun Brown,84,Male,UTI,10016
+PT-0824,James Miller,66,Male,Deep Vein Thrombosis,10036
+PT-0825,Ananya Fernandez,51,Female,COPD Exacerbation,10467
+PT-0826,Jessica Rodriguez,78,Female,Cellulitis,10016
+PT-0827,Elizabeth Chen,72,Female,Appendicitis,10032
+PT-0828,Ananya Kumar,53,Female,UTI,10065
+PT-0829,Wei Davis,30,Male,Sepsis,10128
+PT-0830,Fatima Miller,36,Female,Fracture,10452
+PT-0831,William Singh,81,Male,Fracture,10461
+PT-0832,Mei Martinez,50,Female,Gastroenteritis,10301
+PT-0833,Vikram Brown,38,Male,Pneumonia,10075
+PT-0834,Mei Brown,75,Female,Hypertension Crisis,10003
+PT-0835,Ananya Kim,89,Female,Sepsis,10022
+PT-0836,Sanjay Brown,62,Male,Cellulitis,10075
+PT-0837,Daniel Patel,59,Male,Bronchitis,10452
+PT-0838,Jennifer Kumar,54,Female,UTI,10044
+PT-0839,Raj Singh,91,Male,Liver Disease,10023
+PT-0840,William Sharma,47,Male,Hypertension Crisis,10016
+PT-0841,Sarah Fernandez,68,Female,Sepsis,10040
+PT-0842,Elena Wang,75,Female,Anemia,10065
+PT-0843,James Jones,48,Male,Sepsis,10023
+PT-0844,William Kumar,31,Male,Diabetes Complications,10023
+PT-0845,Rosa Johnson,21,Female,Liver Disease,10461
+PT-0846,Michael Rodriguez,37,Male,Stroke,10028
+PT-0847,Jessica Davis,54,Female,UTI,10044
+PT-0848,Ali Garcia,21,Male,Pneumonia,10022
+PT-0849,Mei Khan,87,Female,Sepsis,10467
+PT-0850,Barbara Kim,40,Female,Deep Vein Thrombosis,10314
+PT-0851,Elena Singh,85,Female,Gastroenteritis,10010
+PT-0852,Mei Kim,47,Female,Stroke,10040
+PT-0853,Ananya Singh,51,Female,Fracture,10010
+PT-0854,James Wang,35,Male,Asthma Attack,10010
+PT-0855,Rosa Smith,80,Female,Heart Failure,10010
+PT-0856,Sanjay Martinez,47,Male,Cardiac Arrest,10467
+PT-0857,Susan Singh,89,Female,Anemia,10028
+PT-0858,William Kumar,66,Male,Renal Failure,10003
+PT-0859,Sanjay Davis,84,Male,Cellulitis,10003
+PT-0860,Rosa Rodriguez,70,Female,Appendicitis,10023
+PT-0861,David Martinez,32,Male,UTI,10314
+PT-0862,Sarah Fernandez,80,Female,Appendicitis,10016
+PT-0863,David Johnson,86,Male,Cardiac Arrest,10065
+PT-0864,Daniel Rodriguez,34,Male,UTI,10001
+PT-0865,John Jones,19,Male,Heart Failure,10075
+PT-0866,Maria Martinez,81,Female,Asthma Attack,10040
+PT-0867,Raj Williams,36,Male,Pneumonia,10003
+PT-0868,Jennifer Kim,78,Female,COPD Exacerbation,10075
+PT-0869,Fatima Smith,33,Female,Renal Failure,10028
+PT-0870,Jessica Johnson,43,Female,UTI,10036
+PT-0871,Mohammed Kumar,57,Male,Hypertension Crisis,10065
+PT-0872,Carlos Wang,33,Male,Sepsis,10452
+PT-0873,Susan Patel,24,Female,Appendicitis,10036
+PT-0874,Sanjay Sharma,19,Male,COPD Exacerbation,10003
+PT-0875,Vikram Davis,19,Male,Pneumonia,10301
+PT-0876,Kavita Jones,65,Female,Stroke,10128
+PT-0877,Mohammed Williams,61,Male,Pneumonia,10019
+PT-0878,Barbara Kim,31,Female,Fracture,10452
+PT-0879,Raj Kim,62,Male,UTI,10075
+PT-0880,Vikram Patel,35,Male,Sepsis,10019
+PT-0881,Sakura Kim,55,Female,Gastroenteritis,10452
+PT-0882,Wei Garcia,87,Male,Asthma Attack,10016
+PT-0883,Sarah Fernandez,88,Female,COPD Exacerbation,10023
+PT-0884,Arjun Martinez,51,Male,Gastroenteritis,10022
+PT-0885,Mary Wang,66,Female,COPD Exacerbation,10001
+PT-0886,Kavita Davis,59,Female,Stroke,10467
+PT-0887,Susan Wang,81,Female,Gastroenteritis,10044
+PT-0888,Priya Singh,59,Female,Diabetes Complications,10036
+PT-0889,Robert Jones,40,Male,Pneumonia,10075
+PT-0890,Mohammed Miller,30,Male,Pneumonia,10301
+PT-0891,Mei Wang,50,Female,Pneumonia,10022
+PT-0892,Hiroshi Williams,19,Male,Appendicitis,10452
+PT-0893,Arjun Johnson,64,Male,Gastroenteritis,10032
+PT-0894,Patricia Fernandez,52,Female,Bronchitis,10019
+PT-0895,Daniel Williams,45,Male,Bronchitis,10036
+PT-0896,Joseph Kim,67,Male,Appendicitis,10075
+PT-0897,Wei Garcia,89,Male,Gastroenteritis,10032
+PT-0898,Wei Patel,76,Male,Anemia,10036
+PT-0899,William Kim,69,Male,Bronchitis,10016
+PT-0900,Carlos Fernandez,74,Male,Asthma Attack,10016
+PT-0901,Ananya Singh,73,Female,Hypertension Crisis,10314
+PT-0902,Wei Kim,45,Male,Liver Disease,10467
+PT-0903,Ananya Khan,75,Female,Liver Disease,10001
+PT-0904,Daniel Fernandez,20,Male,Bronchitis,10044
+PT-0905,Mary Martinez,46,Female,Appendicitis,10016
+PT-0906,Thomas Kim,83,Male,Gastroenteritis,10301
+PT-0907,Michael Johnson,76,Male,Asthma Attack,10044
+PT-0908,Thomas Patel,92,Male,Renal Failure,10128
+PT-0909,Karen Williams,91,Female,Liver Disease,10301
+PT-0910,John Sharma,79,Male,COPD Exacerbation,10452
+PT-0911,Hiroshi Martinez,22,Male,Deep Vein Thrombosis,10028
+PT-0912,Robert Sharma,62,Male,Anemia,10032
+PT-0913,Joseph Fernandez,19,Male,Liver Disease,10019
+PT-0914,Aisha Johnson,58,Female,Gastroenteritis,10301
+PT-0915,Raj Wang,46,Male,Fracture,10019
+PT-0916,Sakura Fernandez,91,Female,Bronchitis,10023
+PT-0917,Sanjay Martinez,68,Male,Fracture,10044
+PT-0918,Jennifer Chen,91,Female,Pneumonia,10467
+PT-0919,Sarah Williams,69,Female,Bronchitis,10032
+PT-0920,David Chen,89,Male,Appendicitis,10452
+PT-0921,Elena Miller,89,Female,Cellulitis,10461
+PT-0922,Joseph Williams,52,Male,Anemia,10016
+PT-0923,Michael Singh,72,Male,Asthma Attack,10022
+PT-0924,Raj Patel,21,Male,Cancer Treatment,10065
+PT-0925,Kavita Khan,36,Female,UTI,10019
+PT-0926,Richard Patel,37,Male,Stroke,10036
+PT-0927,Joseph Fernandez,36,Male,Cancer Treatment,10001
+PT-0928,Linda Martinez,75,Female,Heart Failure,10001
+PT-0929,Susan Kim,45,Female,Appendicitis,10467
+PT-0930,Rosa Chen,36,Female,Cardiac Arrest,10028
+PT-0931,Thomas Garcia,25,Male,Cancer Treatment,10075
+PT-0932,Patricia Khan,19,Female,Stroke,10028
+PT-0933,Ananya Brown,20,Female,Cancer Treatment,10028
+PT-0934,Vikram Wang,30,Male,Hypertension Crisis,10452
+PT-0935,William Miller,82,Male,UTI,10467
+PT-0936,Robert Davis,85,Male,Cancer Treatment,10016
+PT-0937,Fatima Garcia,20,Female,Asthma Attack,10022
+PT-0938,Karen Davis,82,Female,Sepsis,10019
+PT-0939,Fatima Smith,89,Female,Sepsis,10128
+PT-0940,Raj Kumar,35,Male,Stroke,10028
+PT-0941,Sanjay Davis,91,Male,Fracture,10032
+PT-0942,Kavita Sharma,75,Female,Gastroenteritis,10044
+PT-0943,David Tanaka,87,Male,Appendicitis,10044
+PT-0944,Aisha Jones,73,Female,Fracture,10301
+PT-0945,Raj Williams,89,Male,Gastroenteritis,10036
+PT-0946,Raj Jones,21,Male,Hypertension Crisis,10032
+PT-0947,Karen Khan,53,Female,Fracture,10075
+PT-0948,David Garcia,21,Male,Cellulitis,10314
+PT-0949,Kavita Tanaka,47,Female,Cellulitis,10128
+PT-0950,James Patel,28,Male,Heart Failure,10044
+PT-0951,Ananya Garcia,67,Female,Heart Failure,10452
+PT-0952,William Miller,46,Male,Pneumonia,10032
+PT-0953,Thomas Singh,46,Male,Appendicitis,10075
+PT-0954,William Khan,80,Male,Hypertension Crisis,10040
+PT-0955,Sanjay Kumar,23,Male,Cellulitis,10028
+PT-0956,Fatima Fernandez,91,Female,Cellulitis,10467
+PT-0957,Ali Brown,75,Male,UTI,10019
+PT-0958,Ali Kim,68,Male,Pneumonia,10467
+PT-0959,Aisha Johnson,42,Female,Cancer Treatment,10040
+PT-0960,Karen Martinez,77,Female,COPD Exacerbation,10032
+PT-0961,Kavita Johnson,84,Female,Fracture,10040
+PT-0962,Jennifer Wang,32,Female,COPD Exacerbation,10301
+PT-0963,Vikram Singh,59,Male,UTI,10001
+PT-0964,Arjun Tanaka,43,Male,UTI,10023
+PT-0965,Priya Garcia,33,Female,Stroke,10036
+PT-0966,Ananya Williams,85,Female,Liver Disease,10461
+PT-0967,Vikram Kim,66,Male,Pneumonia,10065
+PT-0968,Elena Jones,38,Female,Fracture,10065
+PT-0969,Sanjay Martinez,57,Male,UTI,10010
+PT-0970,Michael Jones,43,Male,Cardiac Arrest,10314
+PT-0971,Mary Khan,81,Female,Heart Failure,10467
+PT-0972,Hiroshi Chen,48,Male,Appendicitis,10301
+PT-0973,Sakura Singh,74,Female,Stroke,10314
+PT-0974,Joseph Kim,53,Male,Cellulitis,10467
+PT-0975,Robert Garcia,36,Male,Pneumonia,10022
+PT-0976,David Johnson,91,Male,Cellulitis,10010
+PT-0977,Jennifer Johnson,31,Female,Anemia,10065
+PT-0978,Daniel Fernandez,91,Male,Gastroenteritis,10065
+PT-0979,Elena Patel,22,Female,Stroke,10010
+PT-0980,Ananya Kumar,26,Female,Anemia,10467
+PT-0981,Daniel Chen,35,Male,Diabetes Complications,10003
+PT-0982,Aisha Singh,85,Female,Appendicitis,10075
+PT-0983,Michael Tanaka,85,Male,Stroke,10452
+PT-0984,Maria Fernandez,58,Female,Sepsis,10461
+PT-0985,Barbara Fernandez,90,Female,Heart Failure,10461
+PT-0986,Mei Garcia,47,Female,Cancer Treatment,10075
+PT-0987,Michael Smith,77,Male,Diabetes Complications,10075
+PT-0988,Maria Johnson,60,Female,Asthma Attack,10467
+PT-0989,James Miller,54,Male,Sepsis,10023
+PT-0990,Karen Wang,88,Female,Hypertension Crisis,10001
+PT-0991,Raj Sharma,68,Male,Deep Vein Thrombosis,10314
+PT-0992,William Miller,60,Male,Hypertension Crisis,10452
+PT-0993,Patricia Jones,79,Female,Fracture,10040
+PT-0994,Sakura Singh,25,Female,Bronchitis,10010
+PT-0995,Rosa Kim,20,Female,Appendicitis,10301
+PT-0996,Ananya Williams,37,Female,Sepsis,10001
+PT-0997,Fatima Kim,39,Female,Deep Vein Thrombosis,10314
+PT-0998,Elizabeth Fernandez,32,Female,Cancer Treatment,10016
+PT-0999,Thomas Singh,29,Male,Heart Failure,10128
+PT-1000,Sakura Martinez,45,Female,Bronchitis,10010
+PT-1001,Michael Patel,22,Male,Appendicitis,10023
+PT-1002,Aisha Smith,79,Female,Bronchitis,10044
+PT-1003,Raj Chen,85,Male,Cancer Treatment,10016
+PT-1004,Michael Wang,34,Male,Appendicitis,10019
+PT-1005,Fatima Wang,32,Female,Cardiac Arrest,10010
+PT-1006,Hiroshi Williams,60,Male,UTI,10019
+PT-1007,Ali Martinez,20,Male,Deep Vein Thrombosis,10010
+PT-1008,Raj Miller,42,Male,Cancer Treatment,10003
+PT-1009,Sakura Brown,52,Female,Fracture,10065
+PT-1010,Linda Smith,89,Female,Bronchitis,10036
+PT-1011,Carlos Patel,88,Male,Hypertension Crisis,10003
+PT-1012,Daniel Tanaka,49,Male,COPD Exacerbation,10023
+PT-1013,Kavita Sharma,87,Female,UTI,10019
+PT-1014,James Chen,24,Male,Diabetes Complications,10028
+PT-1015,John Singh,68,Male,COPD Exacerbation,10314
+PT-1016,Kavita Patel,57,Female,Hypertension Crisis,10075
+PT-1017,Arjun Tanaka,34,Male,Stroke,10040
+PT-1018,Arjun Martinez,77,Male,Heart Failure,10128
+PT-1019,David Fernandez,51,Male,Asthma Attack,10028
+PT-1020,Raj Sharma,76,Male,Heart Failure,10001
+PT-1021,Mohammed Brown,62,Male,Heart Failure,10040
+PT-1022,Daniel Patel,91,Male,Fracture,10461
+PT-1023,Vikram Brown,59,Male,Gastroenteritis,10023
+PT-1024,Rosa Khan,69,Female,Deep Vein Thrombosis,10032
+PT-1025,Hiroshi Davis,88,Male,COPD Exacerbation,10452
+PT-1026,Jennifer Sharma,44,Female,Deep Vein Thrombosis,10032
+PT-1027,Elena Sharma,87,Female,Renal Failure,10065
+PT-1028,Wei Chen,32,Male,Deep Vein Thrombosis,10314
+PT-1029,Priya Kim,30,Female,UTI,10065
+PT-1030,Fatima Williams,31,Female,Cellulitis,10028
+PT-1031,Mei Johnson,29,Female,Appendicitis,10044
+PT-1032,David Jones,75,Male,Gastroenteritis,10010
+PT-1033,Kavita Tanaka,75,Female,Appendicitis,10075
+PT-1034,Karen Tanaka,56,Female,Anemia,10022
+PT-1035,Wei Smith,83,Male,Liver Disease,10044
+PT-1036,Patricia Patel,88,Female,Pneumonia,10001
+PT-1037,Linda Martinez,21,Female,Renal Failure,10032
+PT-1038,Priya Kumar,69,Female,Liver Disease,10032
+PT-1039,William Chen,35,Male,Appendicitis,10467
+PT-1040,Ananya Singh,37,Female,Cancer Treatment,10044
+PT-1041,James Williams,20,Male,Fracture,10452
+PT-1042,Barbara Williams,35,Female,Anemia,10040
+PT-1043,Kavita Garcia,76,Female,Bronchitis,10032
+PT-1044,Fatima Patel,46,Female,COPD Exacerbation,10032
+PT-1045,Wei Chen,48,Male,Bronchitis,10003
+PT-1046,Rosa Tanaka,64,Female,Pneumonia,10019
+PT-1047,Ananya Brown,92,Female,Heart Failure,10023
+PT-1048,Ali Rodriguez,77,Male,Bronchitis,10023
+PT-1049,Joseph Chen,27,Male,Gastroenteritis,10301
+PT-1050,Kavita Johnson,61,Female,Gastroenteritis,10001
+PT-1051,Sakura Wang,78,Female,Deep Vein Thrombosis,10016
+PT-1052,Ananya Martinez,55,Female,COPD Exacerbation,10019
+PT-1053,Elena Rodriguez,25,Female,Heart Failure,10301
+PT-1054,Wei Johnson,55,Male,Cellulitis,10001
+PT-1055,Mei Williams,34,Female,Bronchitis,10023
+PT-1056,Sarah Jones,53,Female,Sepsis,10003
+PT-1057,Michael Fernandez,40,Male,Deep Vein Thrombosis,10044
+PT-1058,Ananya Garcia,51,Female,Renal Failure,10452
+PT-1059,Ali Johnson,61,Male,Stroke,10044
+PT-1060,Mohammed Singh,67,Male,Renal Failure,10040
+PT-1061,Richard Tanaka,62,Male,Pneumonia,10003
+PT-1062,Robert Garcia,77,Male,Liver Disease,10452
+PT-1063,Mei Kim,47,Female,Liver Disease,10028
+PT-1064,Sarah Jones,85,Female,Anemia,10001
+PT-1065,Sakura Kumar,58,Female,Bronchitis,10019
+PT-1066,Carlos Patel,73,Male,Cellulitis,10003
+PT-1067,Sarah Rodriguez,30,Female,Sepsis,10301
+PT-1068,Sakura Davis,42,Female,Bronchitis,10016
+PT-1069,Raj Kim,19,Male,Cardiac Arrest,10023
+PT-1070,Sanjay Brown,85,Male,Diabetes Complications,10040
+PT-1071,Jessica Martinez,50,Female,Appendicitis,10019
+PT-1072,Hiroshi Williams,25,Male,Cellulitis,10075
+PT-1073,Michael Williams,34,Male,Liver Disease,10301
+PT-1074,Michael Garcia,50,Male,Cancer Treatment,10040
+PT-1075,Arjun Rodriguez,72,Male,Hypertension Crisis,10003
+PT-1076,John Rodriguez,25,Male,Liver Disease,10028
+PT-1077,Patricia Rodriguez,51,Female,COPD Exacerbation,10040
+PT-1078,Mohammed Miller,68,Male,COPD Exacerbation,10452
+PT-1079,David Kim,73,Male,Appendicitis,10314
+PT-1080,Arjun Rodriguez,31,Male,Pneumonia,10023
+PT-1081,Wei Rodriguez,75,Male,Cardiac Arrest,10452
+PT-1082,James Johnson,67,Male,Sepsis,10044
+PT-1083,Fatima Tanaka,18,Female,Bronchitis,10452
+PT-1084,Maria Kumar,26,Female,Gastroenteritis,10128
+PT-1085,Vikram Chen,33,Male,Deep Vein Thrombosis,10467
+PT-1086,Priya Martinez,69,Female,Pneumonia,10023
+PT-1087,Rosa Sharma,28,Female,UTI,10010
+PT-1088,William Kim,23,Male,Liver Disease,10075
+PT-1089,Fatima Brown,63,Female,Heart Failure,10023
+PT-1090,Susan Jones,22,Female,Appendicitis,10001
+PT-1091,Mohammed Kumar,26,Male,Gastroenteritis,10010
+PT-1092,Rosa Khan,20,Female,Pneumonia,10016
+PT-1093,Raj Johnson,69,Male,Diabetes Complications,10075
+PT-1094,Rosa Jones,92,Female,Renal Failure,10023
+PT-1095,David Chen,20,Male,Heart Failure,10314
+PT-1096,Joseph Jones,19,Male,COPD Exacerbation,10019
+PT-1097,Linda Khan,39,Female,Deep Vein Thrombosis,10023
+PT-1098,Michael Chen,46,Male,Stroke,10075
+PT-1099,Priya Kumar,59,Female,Diabetes Complications,10301
+PT-1100,Raj Miller,23,Male,Deep Vein Thrombosis,10065
+PT-1101,Jennifer Brown,53,Female,Fracture,10032
+PT-1102,Amit Kim,39,Male,UTI,10128
+PT-1103,David Brown,66,Male,COPD Exacerbation,10001
+PT-1104,Jennifer Smith,18,Female,COPD Exacerbation,10023
+PT-1105,Maria Chen,34,Female,Appendicitis,10044
+PT-1106,Aisha Khan,70,Female,Renal Failure,10065
+PT-1107,Hiroshi Garcia,81,Male,Cellulitis,10023
+PT-1108,Ananya Singh,18,Female,Gastroenteritis,10128
+PT-1109,Michael Wang,30,Male,Cellulitis,10022
+PT-1110,Arjun Miller,53,Male,Pneumonia,10075
+PT-1111,David Chen,81,Male,COPD Exacerbation,10065
+PT-1112,Robert Patel,54,Male,Appendicitis,10032
+PT-1113,Priya Fernandez,76,Female,Pneumonia,10036
+PT-1114,Carlos Garcia,38,Male,Cardiac Arrest,10452
+PT-1115,John Davis,74,Male,Deep Vein Thrombosis,10301
+PT-1116,Maria Miller,59,Female,Renal Failure,10036
+PT-1117,Jessica Brown,48,Female,Anemia,10075
+PT-1118,Jessica Williams,78,Female,Deep Vein Thrombosis,10452
+PT-1119,Sanjay Jones,45,Male,Cellulitis,10040
+PT-1120,Vikram Patel,35,Male,UTI,10075
+PT-1121,Sarah Miller,60,Female,Fracture,10019
+PT-1122,Thomas Jones,32,Male,UTI,10040
+PT-1123,Elizabeth Sharma,46,Female,Cancer Treatment,10314
+PT-1124,Hiroshi Garcia,91,Male,Gastroenteritis,10128
+PT-1125,Sanjay Wang,80,Male,Appendicitis,10301
+PT-1126,Sakura Rodriguez,19,Female,Anemia,10128
+PT-1127,Raj Singh,92,Male,Renal Failure,10301
+PT-1128,Wei Smith,71,Male,Pneumonia,10019
+PT-1129,Aisha Johnson,72,Female,Bronchitis,10028
+PT-1130,Linda Khan,81,Female,Renal Failure,10023
+PT-1131,Sanjay Miller,34,Male,Asthma Attack,10010
+PT-1132,John Smith,79,Male,Cancer Treatment,10065
+PT-1133,Elena Tanaka,21,Female,UTI,10040
+PT-1134,Vikram Garcia,65,Male,UTI,10001
+PT-1135,Vikram Sharma,85,Male,Pneumonia,10010
+PT-1136,Sarah Fernandez,87,Female,Deep Vein Thrombosis,10075
+PT-1137,Hiroshi Sharma,25,Male,Bronchitis,10022
+PT-1138,Michael Kumar,64,Male,UTI,10314
+PT-1139,Amit Patel,40,Male,Gastroenteritis,10023
+PT-1140,David Sharma,48,Male,Gastroenteritis,10036
+PT-1141,Elena Miller,46,Female,Hypertension Crisis,10022
+PT-1142,Aisha Singh,53,Female,Pneumonia,10023
+PT-1143,Ananya Khan,80,Female,Bronchitis,10461
+PT-1144,Mohammed Kim,86,Male,Cancer Treatment,10040
+PT-1145,Jennifer Miller,76,Female,Stroke,10023
+PT-1146,Elizabeth Martinez,27,Female,Diabetes Complications,10065
+PT-1147,Linda Jones,81,Female,Fracture,10075
+PT-1148,Daniel Singh,87,Male,Fracture,10452
+PT-1149,Maria Khan,20,Female,Cancer Treatment,10075
+PT-1150,James Davis,84,Male,Hypertension Crisis,10032
+PT-1151,Priya Chen,85,Female,Gastroenteritis,10040
+PT-1152,Karen Tanaka,34,Female,Cancer Treatment,10065
+PT-1153,Jessica Chen,65,Female,Cancer Treatment,10019
+PT-1154,Amit Martinez,76,Male,COPD Exacerbation,10314
+PT-1155,Carlos Martinez,41,Male,COPD Exacerbation,10044
+PT-1156,Joseph Brown,23,Male,Hypertension Crisis,10301
+PT-1157,Arjun Rodriguez,65,Male,COPD Exacerbation,10075
+PT-1158,Raj Patel,36,Male,Asthma Attack,10040
+PT-1159,Carlos Martinez,33,Male,Cardiac Arrest,10028
+PT-1160,Barbara Khan,58,Female,Fracture,10001
+PT-1161,Karen Chen,55,Female,Deep Vein Thrombosis,10044
+PT-1162,Priya Brown,79,Female,Pneumonia,10044
+PT-1163,Daniel Smith,69,Male,Cellulitis,10128
+PT-1164,Ananya Williams,59,Female,Pneumonia,10314
+PT-1165,Wei Wang,46,Male,Sepsis,10075
+PT-1166,John Kim,75,Male,Stroke,10461
+PT-1167,Susan Chen,58,Female,Cellulitis,10314
+PT-1168,Amit Kumar,36,Male,Anemia,10022
+PT-1169,Ananya Smith,54,Female,Asthma Attack,10022
+PT-1170,Sakura Kim,29,Female,Appendicitis,10040
+PT-1171,Sakura Martinez,38,Female,Anemia,10032
+PT-1172,Wei Fernandez,29,Male,Fracture,10075
+PT-1173,Mei Wang,60,Female,Stroke,10301
+PT-1174,Jennifer Smith,70,Female,Sepsis,10032
+PT-1175,Carlos Khan,90,Male,Fracture,10075
+PT-1176,Vikram Martinez,88,Male,Heart Failure,10019
+PT-1177,Elena Martinez,81,Female,Gastroenteritis,10040
+PT-1178,James Smith,37,Male,Sepsis,10010
+PT-1179,Linda Martinez,71,Female,COPD Exacerbation,10452
+PT-1180,James Brown,53,Male,Heart Failure,10023
+PT-1181,Elena Chen,90,Female,Anemia,10003
+PT-1182,Linda Patel,83,Female,Deep Vein Thrombosis,10001
+PT-1183,Elizabeth Tanaka,25,Female,Fracture,10016
+PT-1184,Barbara Patel,38,Female,Pneumonia,10003
+PT-1185,Maria Patel,24,Female,Cancer Treatment,10010
+PT-1186,Ali Miller,41,Male,Diabetes Complications,10314
+PT-1187,Carlos Sharma,58,Male,Cancer Treatment,10003
+PT-1188,Linda Kim,92,Female,Asthma Attack,10044
+PT-1189,David Wang,54,Male,Asthma Attack,10452
+PT-1190,Priya Garcia,31,Female,Appendicitis,10044
+PT-1191,Richard Kim,85,Male,Gastroenteritis,10467
+PT-1192,Sanjay Khan,27,Male,Diabetes Complications,10044
+PT-1193,Mohammed Patel,57,Male,Asthma Attack,10044
+PT-1194,Kavita Wang,61,Female,COPD Exacerbation,10010
+PT-1195,Michael Davis,34,Male,Fracture,10128
+PT-1196,Barbara Miller,34,Female,Stroke,10032
+PT-1197,John Smith,79,Male,Anemia,10019
+PT-1198,Michael Johnson,83,Male,Deep Vein Thrombosis,10019
+PT-1199,Linda Rodriguez,23,Female,Stroke,10010
+PT-1200,Michael Brown,44,Male,Deep Vein Thrombosis,10075
+PT-1201,Amit Smith,29,Male,Fracture,10003
+PT-1202,Ananya Garcia,82,Female,Cellulitis,10128
+PT-1203,Michael Tanaka,19,Male,Bronchitis,10075
+PT-1204,Daniel Garcia,86,Male,Cardiac Arrest,10036
+PT-1205,Ali Chen,64,Male,Deep Vein Thrombosis,10065
+PT-1206,Linda Garcia,63,Female,Liver Disease,10032
+PT-1207,Ali Davis,70,Male,Diabetes Complications,10016
+PT-1208,Arjun Brown,84,Male,Fracture,10452
+PT-1209,Karen Kim,23,Female,Stroke,10016
+PT-1210,Linda Kumar,54,Female,UTI,10314
+PT-1211,Sakura Davis,88,Female,Anemia,10010
+PT-1212,Susan Williams,78,Female,Asthma Attack,10065
+PT-1213,Mohammed Brown,68,Male,UTI,10461
+PT-1214,Michael Jones,68,Male,Liver Disease,10301
+PT-1215,William Williams,64,Male,Appendicitis,10016
+PT-1216,Hiroshi Kumar,33,Male,Renal Failure,10032
+PT-1217,Sarah Tanaka,52,Female,Liver Disease,10022
+PT-1218,Kavita Kumar,80,Female,Bronchitis,10003
+PT-1219,Arjun Brown,33,Male,Sepsis,10452
+PT-1220,Jessica Jones,21,Female,Diabetes Complications,10019
+PT-1221,Mohammed Smith,40,Male,Liver Disease,10314
+PT-1222,Barbara Martinez,30,Female,Stroke,10461
+PT-1223,Sakura Miller,55,Female,Heart Failure,10452
+PT-1224,Rosa Sharma,87,Female,Gastroenteritis,10001
+PT-1225,Sanjay Brown,67,Male,UTI,10016
+PT-1226,Sakura Khan,22,Female,Pneumonia,10065
+PT-1227,Elizabeth Chen,73,Female,Fracture,10010
+PT-1228,Mei Brown,90,Female,Heart Failure,10467
+PT-1229,Mei Kim,38,Female,Bronchitis,10019
+PT-1230,Sarah Chen,66,Female,Cellulitis,10022
+PT-1231,Priya Johnson,21,Female,Deep Vein Thrombosis,10019
+PT-1232,Amit Patel,92,Male,Cardiac Arrest,10016
+PT-1233,Linda Singh,62,Female,Asthma Attack,10032
+PT-1234,Patricia Davis,49,Female,Renal Failure,10010
+PT-1235,John Martinez,32,Male,Hypertension Crisis,10065
+PT-1236,Carlos Sharma,22,Male,UTI,10032
+PT-1237,Sarah Smith,78,Female,Deep Vein Thrombosis,10001
+PT-1238,Fatima Tanaka,67,Female,Hypertension Crisis,10301
+PT-1239,Mohammed Brown,44,Male,Hypertension Crisis,10452
+PT-1240,Elizabeth Fernandez,56,Female,Asthma Attack,10032
+PT-1241,Mohammed Williams,86,Male,Appendicitis,10010
+PT-1242,Patricia Martinez,91,Female,Liver Disease,10128
+PT-1243,Wei Brown,61,Male,Sepsis,10023
+PT-1244,Maria Miller,62,Female,Stroke,10010
+PT-1245,Maria Kim,58,Female,Appendicitis,10032
+PT-1246,Sarah Fernandez,83,Female,UTI,10467
+PT-1247,James Wang,41,Male,Deep Vein Thrombosis,10452
+PT-1248,Arjun Rodriguez,86,Male,Cellulitis,10032
+PT-1249,Ali Miller,64,Male,UTI,10044
+PT-1250,David Martinez,73,Male,Anemia,10016
+PT-1251,Richard Singh,52,Male,Cancer Treatment,10065
+PT-1252,Kavita Davis,69,Female,Renal Failure,10036
+PT-1253,Richard Smith,49,Male,Cancer Treatment,10040
+PT-1254,Rosa Singh,72,Female,Pneumonia,10075
+PT-1255,Thomas Jones,21,Male,Sepsis,10003
+PT-1256,Robert Chen,20,Male,Pneumonia,10023
+PT-1257,Kavita Martinez,26,Female,Anemia,10022
+PT-1258,Vikram Jones,48,Male,Diabetes Complications,10301
+PT-1259,Ali Tanaka,85,Male,Sepsis,10452
+PT-1260,Joseph Fernandez,33,Male,Hypertension Crisis,10016
+PT-1261,Jessica Singh,45,Female,Fracture,10036
+PT-1262,Richard Rodriguez,74,Male,Anemia,10003
+PT-1263,Mohammed Kim,65,Male,Diabetes Complications,10016
+PT-1264,Mei Davis,53,Female,Fracture,10022
+PT-1265,Ananya Martinez,20,Female,Cellulitis,10019
+PT-1266,Joseph Rodriguez,88,Male,Liver Disease,10010
+PT-1267,Linda Kim,48,Female,UTI,10028
+PT-1268,Vikram Rodriguez,56,Male,Stroke,10128
+PT-1269,Susan Garcia,74,Female,Hypertension Crisis,10032
+PT-1270,Thomas Williams,80,Male,Heart Failure,10032
+PT-1271,Maria Brown,38,Female,Sepsis,10461
+PT-1272,Amit Singh,88,Male,Hypertension Crisis,10040
+PT-1273,Robert Garcia,74,Male,Fracture,10001
+PT-1274,Susan Martinez,58,Female,Deep Vein Thrombosis,10023
+PT-1275,William Davis,84,Male,Fracture,10314
+PT-1276,Priya Khan,79,Female,Fracture,10003
+PT-1277,Wei Sharma,54,Male,Appendicitis,10023
+PT-1278,Ananya Garcia,68,Female,Liver Disease,10301
+PT-1279,James Smith,89,Male,Cellulitis,10128
+PT-1280,Arjun Miller,51,Male,COPD Exacerbation,10019
+PT-1281,Kavita Singh,51,Female,Fracture,10023
+PT-1282,Elizabeth Tanaka,33,Female,Cardiac Arrest,10461
+PT-1283,Sakura Chen,33,Female,Renal Failure,10075
+PT-1284,Thomas Martinez,81,Male,Liver Disease,10044
+PT-1285,Susan Fernandez,45,Female,Cancer Treatment,10075
+PT-1286,Elizabeth Singh,36,Female,Cardiac Arrest,10010
+PT-1287,Jessica Fernandez,75,Female,Renal Failure,10022
+PT-1288,Jennifer Smith,78,Female,Fracture,10016
+PT-1289,Susan Kumar,72,Female,Cellulitis,10003
+PT-1290,Michael Kim,25,Male,Pneumonia,10016
+PT-1291,Mohammed Patel,23,Male,Cardiac Arrest,10003
+PT-1292,Karen Kumar,65,Female,Fracture,10467
+PT-1293,Wei Garcia,51,Male,COPD Exacerbation,10461
+PT-1294,Priya Khan,34,Female,Stroke,10016
+PT-1295,Barbara Rodriguez,32,Female,Hypertension Crisis,10019
+PT-1296,Mohammed Rodriguez,64,Male,Anemia,10010
+PT-1297,Kavita Rodriguez,84,Female,Hypertension Crisis,10032
+PT-1298,Raj Chen,37,Male,Gastroenteritis,10040
+PT-1299,Richard Jones,24,Male,Renal Failure,10065
+PT-1300,Mohammed Rodriguez,38,Male,UTI,10032
+PT-1301,Mohammed Johnson,74,Male,Asthma Attack,10467
+PT-1302,Sakura Chen,32,Female,Fracture,10036
+PT-1303,Jennifer Miller,54,Female,COPD Exacerbation,10065
+PT-1304,Elena Tanaka,45,Female,Deep Vein Thrombosis,10001
+PT-1305,Sanjay Williams,49,Male,Heart Failure,10036
+PT-1306,Mary Martinez,33,Female,Liver Disease,10022
+PT-1307,Raj Jones,21,Male,Stroke,10040
+PT-1308,Sakura Rodriguez,18,Female,Hypertension Crisis,10019
+PT-1309,Priya Tanaka,34,Female,Appendicitis,10019
+PT-1310,Priya Johnson,27,Female,Gastroenteritis,10314
+PT-1311,Jennifer Kumar,50,Female,COPD Exacerbation,10128
+PT-1312,Jennifer Smith,44,Female,COPD Exacerbation,10028
+PT-1313,Karen Jones,33,Female,Cancer Treatment,10452
+PT-1314,Karen Fernandez,34,Female,Asthma Attack,10036
+PT-1315,Aisha Miller,80,Female,UTI,10028
+PT-1316,Sarah Tanaka,72,Female,Stroke,10032
+PT-1317,Kavita Garcia,73,Female,Anemia,10023
+PT-1318,Ali Sharma,77,Male,Renal Failure,10044
+PT-1319,Aisha Wang,28,Female,Cancer Treatment,10040
+PT-1320,Jennifer Chen,56,Female,Fracture,10044
+PT-1321,Jessica Wang,72,Female,Cancer Treatment,10301
+PT-1322,Carlos Williams,23,Male,Bronchitis,10036
+PT-1323,Maria Brown,77,Female,Deep Vein Thrombosis,10003
+PT-1324,Sarah Tanaka,28,Female,Bronchitis,10001
+PT-1325,Arjun Garcia,41,Male,Liver Disease,10019
+PT-1326,Sanjay Martinez,58,Male,Deep Vein Thrombosis,10040
+PT-1327,Kavita Rodriguez,61,Female,COPD Exacerbation,10075
+PT-1328,John Fernandez,51,Male,Diabetes Complications,10032
+PT-1329,James Kumar,32,Male,Cardiac Arrest,10065
+PT-1330,Sakura Kumar,80,Female,Cancer Treatment,10314
+PT-1331,Fatima Martinez,29,Female,Fracture,10044
+PT-1332,Richard Brown,20,Male,Appendicitis,10001
+PT-1333,Mohammed Jones,48,Male,Anemia,10467
+PT-1334,John Martinez,77,Male,Fracture,10452
+PT-1335,Mary Brown,39,Female,Fracture,10040
+PT-1336,Mei Smith,75,Female,Deep Vein Thrombosis,10128
+PT-1337,Daniel Tanaka,68,Male,Pneumonia,10016
+PT-1338,Michael Singh,71,Male,Heart Failure,10301
+PT-1339,Patricia Chen,69,Female,Heart Failure,10461
+PT-1340,Jessica Johnson,85,Female,Cardiac Arrest,10032
+PT-1341,Rosa Williams,52,Female,Anemia,10452
+PT-1342,Mohammed Fernandez,62,Male,UTI,10032
+PT-1343,William Martinez,42,Male,Heart Failure,10022
+PT-1344,Jessica Wang,46,Female,Deep Vein Thrombosis,10016
+PT-1345,Barbara Martinez,67,Female,Anemia,10022
+PT-1346,Elizabeth Fernandez,44,Female,Cancer Treatment,10023
+PT-1347,Barbara Garcia,43,Female,COPD Exacerbation,10314
+PT-1348,Linda Singh,81,Female,Cancer Treatment,10128
+PT-1349,Carlos Johnson,20,Male,Asthma Attack,10003
+PT-1350,Elizabeth Garcia,82,Female,Pneumonia,10023
+PT-1351,Maria Brown,47,Female,Diabetes Complications,10467
+PT-1352,Mohammed Rodriguez,61,Male,Asthma Attack,10019
+PT-1353,Barbara Wang,31,Female,Pneumonia,10040
+PT-1354,Linda Brown,31,Female,Gastroenteritis,10019
+PT-1355,William Brown,44,Male,Asthma Attack,10065
+PT-1356,Sakura Wang,81,Female,Diabetes Complications,10044
+PT-1357,Priya Jones,33,Female,Appendicitis,10040
+PT-1358,Mary Davis,78,Female,Hypertension Crisis,10010
+PT-1359,John Rodriguez,65,Male,Anemia,10022
+PT-1360,David Wang,71,Male,Renal Failure,10044
+PT-1361,Maria Singh,76,Female,Bronchitis,10022
+PT-1362,Arjun Jones,19,Male,Bronchitis,10023
+PT-1363,Raj Sharma,69,Male,COPD Exacerbation,10032
+PT-1364,Vikram Johnson,37,Male,Deep Vein Thrombosis,10019
+PT-1365,Maria Kumar,88,Female,Cancer Treatment,10016
+PT-1366,Mary Rodriguez,85,Female,Cellulitis,10044
+PT-1367,Sakura Miller,87,Female,Cellulitis,10314
+PT-1368,Ananya Kumar,43,Female,Cancer Treatment,10023
+PT-1369,Carlos Sharma,67,Male,Fracture,10461
+PT-1370,Susan Williams,83,Female,Gastroenteritis,10010
+PT-1371,Elizabeth Smith,21,Female,Gastroenteritis,10301
+PT-1372,Jessica Martinez,72,Female,Bronchitis,10036
+PT-1373,Amit Rodriguez,82,Male,Asthma Attack,10036
+PT-1374,Michael Khan,56,Male,Deep Vein Thrombosis,10001
+PT-1375,Priya Davis,92,Female,Deep Vein Thrombosis,10467
+PT-1376,Amit Martinez,54,Male,Deep Vein Thrombosis,10044
+PT-1377,Aisha Davis,31,Female,Hypertension Crisis,10461
+PT-1378,Amit Khan,30,Male,Fracture,10032
+PT-1379,Jennifer Williams,25,Female,Anemia,10044
+PT-1380,Susan Khan,27,Female,Asthma Attack,10461
+PT-1381,Elena Kim,84,Female,Liver Disease,10003
+PT-1382,Maria Khan,80,Female,Anemia,10065
+PT-1383,Ali Jones,80,Male,UTI,10044
+PT-1384,Richard Khan,78,Male,Pneumonia,10065
+PT-1385,Linda Fernandez,70,Female,Diabetes Complications,10036
+PT-1386,Elena Martinez,23,Female,Bronchitis,10044
+PT-1387,Amit Martinez,65,Male,Cancer Treatment,10010
+PT-1388,Mary Jones,36,Female,Deep Vein Thrombosis,10032
+PT-1389,Daniel Martinez,45,Male,COPD Exacerbation,10452
+PT-1390,Michael Kim,62,Male,Stroke,10019
+PT-1391,Mei Tanaka,57,Female,Deep Vein Thrombosis,10040
+PT-1392,Fatima Chen,34,Female,Fracture,10461
+PT-1393,Sakura Khan,37,Female,Hypertension Crisis,10023
+PT-1394,Fatima Davis,68,Female,Hypertension Crisis,10467
+PT-1395,Arjun Rodriguez,29,Male,COPD Exacerbation,10001
+PT-1396,Rosa Brown,89,Female,Stroke,10075
+PT-1397,Wei Wang,42,Male,Heart Failure,10461
+PT-1398,Michael Kim,41,Male,Cardiac Arrest,10003
+PT-1399,Joseph Tanaka,74,Male,Stroke,10467
+PT-1400,Fatima Tanaka,23,Female,Heart Failure,10001
+PT-1401,Maria Garcia,71,Female,Cardiac Arrest,10461
+PT-1402,Fatima Rodriguez,29,Female,Diabetes Complications,10036
+PT-1403,Daniel Jones,41,Male,Sepsis,10023
+PT-1404,Daniel Singh,39,Male,Pneumonia,10314
+PT-1405,Elizabeth Smith,25,Female,Cancer Treatment,10028
+PT-1406,Raj Jones,70,Male,Hypertension Crisis,10003
+PT-1407,Linda Johnson,43,Female,Renal Failure,10314
+PT-1408,Mohammed Wang,82,Male,Liver Disease,10036
+PT-1409,Patricia Sharma,77,Female,Gastroenteritis,10032
+PT-1410,Mohammed Smith,70,Male,Renal Failure,10001
+PT-1411,Rosa Tanaka,30,Female,Renal Failure,10467
+PT-1412,Daniel Tanaka,70,Male,UTI,10023
+PT-1413,David Patel,87,Male,COPD Exacerbation,10128
+PT-1414,Rosa Khan,23,Female,Cardiac Arrest,10040
+PT-1415,Elizabeth Smith,25,Female,Heart Failure,10003
+PT-1416,Fatima Patel,45,Female,Deep Vein Thrombosis,10461
+PT-1417,Patricia Garcia,86,Female,Deep Vein Thrombosis,10023
+PT-1418,Jennifer Kumar,33,Female,Fracture,10467
+PT-1419,Maria Miller,82,Female,Hypertension Crisis,10016
+PT-1420,Sakura Rodriguez,49,Female,Hypertension Crisis,10016
+PT-1421,Arjun Fernandez,60,Male,Cardiac Arrest,10044
+PT-1422,Hiroshi Chen,18,Male,Cardiac Arrest,10065
+PT-1423,Rosa Chen,68,Female,Gastroenteritis,10023
+PT-1424,Carlos Smith,74,Male,Diabetes Complications,10022
+PT-1425,Kavita Patel,67,Female,COPD Exacerbation,10001
+PT-1426,Arjun Patel,42,Male,UTI,10001
+PT-1427,James Rodriguez,63,Male,Appendicitis,10023
+PT-1428,Jessica Davis,81,Female,Asthma Attack,10019
+PT-1429,Mei Fernandez,44,Female,Cardiac Arrest,10075
+PT-1430,Linda Rodriguez,90,Female,Bronchitis,10452
+PT-1431,Carlos Miller,90,Male,Cellulitis,10301
+PT-1432,John Tanaka,34,Male,Stroke,10044
+PT-1433,Elena Davis,84,Female,Sepsis,10075
+PT-1434,Carlos Fernandez,50,Male,Gastroenteritis,10040
+PT-1435,Sanjay Johnson,59,Male,Anemia,10032
+PT-1436,Linda Wang,77,Female,Heart Failure,10022
+PT-1437,Joseph Johnson,53,Male,Anemia,10467
+PT-1438,Priya Smith,68,Female,Appendicitis,10016
+PT-1439,Wei Smith,46,Male,Anemia,10023
+PT-1440,Richard Garcia,60,Male,Cancer Treatment,10023
+PT-1441,James Chen,73,Male,Cardiac Arrest,10301
+PT-1442,Sarah Davis,31,Female,Heart Failure,10128
+PT-1443,Patricia Sharma,84,Female,Renal Failure,10023
+PT-1444,Linda Khan,92,Female,Diabetes Complications,10023
+PT-1445,Robert Kumar,58,Male,Stroke,10044
+PT-1446,Arjun Johnson,56,Male,Cellulitis,10032
+PT-1447,Michael Johnson,89,Male,Pneumonia,10010
+PT-1448,Fatima Brown,70,Female,Renal Failure,10314
+PT-1449,Arjun Kumar,77,Male,Anemia,10314
+PT-1450,Raj Smith,76,Male,Bronchitis,10016
+PT-1451,Michael Brown,19,Male,Cellulitis,10023
+PT-1452,Wei Jones,83,Male,Sepsis,10022
+PT-1453,Mei Fernandez,74,Female,COPD Exacerbation,10128
+PT-1454,Robert Johnson,34,Male,Cancer Treatment,10301
+PT-1455,Aisha Patel,57,Female,Deep Vein Thrombosis,10467
+PT-1456,David Chen,57,Male,Cellulitis,10016
+PT-1457,Ananya Smith,84,Female,Deep Vein Thrombosis,10044
+PT-1458,Joseph Wang,89,Male,Pneumonia,10032
+PT-1459,Susan Miller,43,Female,Stroke,10016
+PT-1460,Mohammed Khan,60,Male,Deep Vein Thrombosis,10301
+PT-1461,Kavita Martinez,71,Female,Hypertension Crisis,10065
+PT-1462,Arjun Johnson,81,Male,Renal Failure,10001
+PT-1463,Joseph Khan,45,Male,Renal Failure,10452
+PT-1464,Fatima Miller,69,Female,COPD Exacerbation,10001
+PT-1465,Mary Williams,63,Female,Cardiac Arrest,10467
+PT-1466,David Martinez,74,Male,Appendicitis,10301
+PT-1467,Patricia Smith,43,Female,Appendicitis,10010
+PT-1468,Joseph Rodriguez,40,Male,Hypertension Crisis,10467
+PT-1469,William Miller,20,Male,COPD Exacerbation,10003
+PT-1470,James Jones,66,Male,Diabetes Complications,10016
+PT-1471,Daniel Khan,48,Male,Asthma Attack,10022
+PT-1472,Ali Fernandez,73,Male,Stroke,10036
+PT-1473,David Miller,42,Male,Gastroenteritis,10028
+PT-1474,Priya Fernandez,72,Female,Renal Failure,10019
+PT-1475,Carlos Martinez,37,Male,Hypertension Crisis,10128
+PT-1476,Thomas Jones,83,Male,Deep Vein Thrombosis,10452
+PT-1477,John Chen,26,Male,COPD Exacerbation,10461
+PT-1478,Aisha Patel,81,Female,Bronchitis,10040
+PT-1479,Raj Patel,85,Male,Heart Failure,10452
+PT-1480,Sarah Tanaka,69,Female,Deep Vein Thrombosis,10019
+PT-1481,Joseph Miller,75,Male,Renal Failure,10028
+PT-1482,Daniel Singh,66,Male,Deep Vein Thrombosis,10065
+PT-1483,Sarah Kim,28,Female,Fracture,10023
+PT-1484,Sakura Wang,63,Female,Renal Failure,10301
+PT-1485,Arjun Wang,61,Male,Anemia,10040
+PT-1486,Maria Singh,65,Female,Heart Failure,10016
+PT-1487,Fatima Smith,40,Female,UTI,10128
+PT-1488,Jennifer Patel,28,Female,Cancer Treatment,10461
+PT-1489,Thomas Davis,30,Male,Diabetes Complications,10023
+PT-1490,Patricia Kim,43,Female,Hypertension Crisis,10075
+PT-1491,Sarah Martinez,53,Female,Appendicitis,10314
+PT-1492,Carlos Rodriguez,19,Male,Cancer Treatment,10010
+PT-1493,Fatima Kumar,92,Female,Cardiac Arrest,10452
+PT-1494,Vikram Davis,47,Male,Appendicitis,10452
+PT-1495,Ali Tanaka,88,Male,UTI,10040
+PT-1496,Jennifer Sharma,42,Female,Anemia,10032
+PT-1497,Arjun Khan,89,Male,Cardiac Arrest,10022
+PT-1498,Wei Jones,57,Male,Cardiac Arrest,10452
+PT-1499,Priya Davis,71,Female,Anemia,10028
+PT-1500,Priya Tanaka,20,Female,Deep Vein Thrombosis,10019
+PT-1501,David Sharma,90,Male,Cellulitis,10314
+PT-1502,Fatima Miller,68,Female,Stroke,10467
+PT-1503,Susan Chen,31,Female,Hypertension Crisis,10301
+PT-1504,Karen Williams,39,Female,Diabetes Complications,10467
+PT-1505,Robert Fernandez,80,Male,Cardiac Arrest,10065
+PT-1506,John Kumar,54,Male,Appendicitis,10128
+PT-1507,Aisha Williams,76,Female,Pneumonia,10022
+PT-1508,William Sharma,70,Male,Liver Disease,10065
+PT-1509,David Kim,71,Male,Heart Failure,10023
+PT-1510,Susan Jones,44,Female,Cancer Treatment,10032
+PT-1511,Elizabeth Fernandez,91,Female,Cancer Treatment,10301
+PT-1512,Ali Khan,53,Male,Appendicitis,10001
+PT-1513,Arjun Williams,69,Male,Cellulitis,10128
+PT-1514,Elena Chen,76,Female,UTI,10301
+PT-1515,John Martinez,76,Male,Asthma Attack,10010
+PT-1516,Kavita Garcia,71,Female,Renal Failure,10065
+PT-1517,Sakura Kumar,41,Female,Deep Vein Thrombosis,10036
+PT-1518,Patricia Davis,38,Female,Sepsis,10467
+PT-1519,Jennifer Miller,81,Female,Anemia,10467
+PT-1520,Amit Williams,31,Male,Bronchitis,10016
+PT-1521,Sakura Garcia,50,Female,Appendicitis,10461
+PT-1522,Arjun Smith,27,Male,UTI,10028
+PT-1523,Fatima Miller,68,Female,Pneumonia,10001
+PT-1524,Linda Jones,59,Female,UTI,10452
+PT-1525,Jennifer Williams,88,Female,Renal Failure,10040
+PT-1526,Mohammed Rodriguez,38,Male,COPD Exacerbation,10001
+PT-1527,William Martinez,33,Male,Gastroenteritis,10028
+PT-1528,John Smith,52,Male,Fracture,10040
+PT-1529,Elizabeth Miller,22,Female,Gastroenteritis,10075
+PT-1530,Patricia Wang,31,Female,Liver Disease,10010
+PT-1531,Patricia Fernandez,18,Female,Pneumonia,10028
+PT-1532,Joseph Patel,48,Male,Appendicitis,10023
+PT-1533,Sanjay Smith,19,Male,Hypertension Crisis,10075
+PT-1534,Joseph Brown,39,Male,COPD Exacerbation,10019
+PT-1535,Aisha Brown,59,Female,Hypertension Crisis,10467
+PT-1536,Hiroshi Miller,87,Male,Liver Disease,10032
+PT-1537,Joseph Miller,31,Male,Asthma Attack,10016
+PT-1538,James Kumar,58,Male,Cardiac Arrest,10028
+PT-1539,Arjun Davis,26,Male,Sepsis,10314
+PT-1540,Patricia Williams,45,Female,Anemia,10010
+PT-1541,Linda Kim,90,Female,COPD Exacerbation,10003
+PT-1542,Hiroshi Sharma,67,Male,Fracture,10016
+PT-1543,Raj Chen,26,Male,Hypertension Crisis,10001
+PT-1544,Fatima Wang,47,Female,Bronchitis,10301
+PT-1545,Joseph Smith,33,Male,Cancer Treatment,10128
+PT-1546,Jessica Fernandez,28,Female,Pneumonia,10044
+PT-1547,Mei Martinez,43,Female,Fracture,10028
+PT-1548,Robert Davis,74,Male,Hypertension Crisis,10044
+PT-1549,Priya Johnson,84,Female,Anemia,10010
+PT-1550,Joseph Sharma,61,Male,Renal Failure,10075
+PT-1551,Joseph Davis,66,Male,Bronchitis,10016
+PT-1552,Arjun Smith,26,Male,Heart Failure,10023
+PT-1553,Robert Jones,44,Male,Fracture,10023
+PT-1554,Wei Kim,44,Male,Renal Failure,10461
+PT-1555,Sanjay Khan,57,Male,COPD Exacerbation,10075
+PT-1556,Sanjay Garcia,49,Male,Cancer Treatment,10010
+PT-1557,Susan Rodriguez,79,Female,Stroke,10022
+PT-1558,Fatima Garcia,78,Female,UTI,10032
+PT-1559,Barbara Chen,20,Female,Liver Disease,10032
+PT-1560,Daniel Fernandez,86,Male,Fracture,10467
+PT-1561,Thomas Kumar,77,Male,Cancer Treatment,10040
+PT-1562,Fatima Kim,79,Female,Stroke,10016
+PT-1563,Mohammed Miller,37,Male,Appendicitis,10001
+PT-1564,Ali Patel,80,Male,Liver Disease,10032
+PT-1565,Ananya Kumar,80,Female,Cancer Treatment,10301
+PT-1566,Sanjay Johnson,33,Male,Liver Disease,10301
+PT-1567,Richard Singh,50,Male,Asthma Attack,10461
+PT-1568,Ananya Johnson,67,Female,Anemia,10128
+PT-1569,Mohammed Johnson,64,Male,Cardiac Arrest,10044
+PT-1570,Kavita Khan,36,Female,Sepsis,10128
+PT-1571,James Brown,29,Male,Liver Disease,10028
+PT-1572,Ali Miller,72,Male,COPD Exacerbation,10032
+PT-1573,Karen Wang,86,Female,Liver Disease,10301
+PT-1574,Maria Williams,31,Female,Deep Vein Thrombosis,10022
+PT-1575,Thomas Miller,68,Male,Cancer Treatment,10001
+PT-1576,Mohammed Smith,30,Male,Stroke,10032
+PT-1577,Karen Singh,39,Female,COPD Exacerbation,10022
+PT-1578,David Miller,80,Male,COPD Exacerbation,10461
+PT-1579,Arjun Tanaka,45,Male,COPD Exacerbation,10075
+PT-1580,William Miller,51,Male,Anemia,10040
+PT-1581,William Williams,55,Male,Stroke,10028
+PT-1582,Thomas Williams,61,Male,Cardiac Arrest,10301
+PT-1583,Mohammed Chen,30,Male,Cardiac Arrest,10019
+PT-1584,Mary Tanaka,23,Female,Diabetes Complications,10075
+PT-1585,Vikram Fernandez,84,Male,Sepsis,10452
+PT-1586,Priya Fernandez,72,Female,Hypertension Crisis,10022
+PT-1587,Priya Davis,64,Female,Liver Disease,10028
+PT-1588,Amit Sharma,30,Male,Cardiac Arrest,10040
+PT-1589,Barbara Smith,33,Female,Bronchitis,10003
+PT-1590,Amit Khan,78,Male,Bronchitis,10032
+PT-1591,James Sharma,20,Male,Asthma Attack,10019
+PT-1592,Sakura Davis,80,Female,Liver Disease,10314
+PT-1593,Amit Singh,78,Male,Diabetes Complications,10028
+PT-1594,Kavita Miller,36,Female,Bronchitis,10301
+PT-1595,David Chen,29,Male,Cancer Treatment,10467
+PT-1596,Elizabeth Khan,32,Female,Heart Failure,10467
+PT-1597,Joseph Miller,39,Male,Stroke,10036
+PT-1598,Mary Garcia,59,Female,Liver Disease,10003
+PT-1599,Thomas Chen,33,Male,Fracture,10467
+PT-1600,Jennifer Sharma,46,Female,Deep Vein Thrombosis,10314
+PT-1601,Raj Kumar,66,Male,Gastroenteritis,10032
+PT-1602,Joseph Rodriguez,32,Male,Cancer Treatment,10023
+PT-1603,John Sharma,42,Male,Diabetes Complications,10301
+PT-1604,Barbara Sharma,66,Female,Deep Vein Thrombosis,10001
+PT-1605,Patricia Tanaka,86,Female,Appendicitis,10028
+PT-1606,Priya Patel,34,Female,Bronchitis,10314
+PT-1607,Michael Kumar,19,Male,Gastroenteritis,10040
+PT-1608,Barbara Martinez,46,Female,Heart Failure,10040
+PT-1609,Hiroshi Martinez,36,Male,Pneumonia,10314
+PT-1610,Karen Wang,33,Female,Sepsis,10301
+PT-1611,Susan Chen,55,Female,Liver Disease,10019
+PT-1612,Barbara Miller,46,Female,Pneumonia,10065
+PT-1613,Fatima Martinez,38,Female,Cardiac Arrest,10467
+PT-1614,Priya Singh,78,Female,Asthma Attack,10028
+PT-1615,Jennifer Wang,54,Female,Cancer Treatment,10075
+PT-1616,Linda Jones,59,Female,Deep Vein Thrombosis,10019
+PT-1617,Sakura Garcia,91,Female,Fracture,10040
+PT-1618,Karen Jones,44,Female,Appendicitis,10075
+PT-1619,Amit Tanaka,31,Male,Fracture,10028
+PT-1620,Elizabeth Johnson,30,Female,Asthma Attack,10452
+PT-1621,Robert Brown,83,Male,Hypertension Crisis,10301
+PT-1622,Barbara Kumar,49,Female,Pneumonia,10036
+PT-1623,Vikram Chen,56,Male,Cellulitis,10065
+PT-1624,Jennifer Khan,66,Female,Sepsis,10040
+PT-1625,Mary Brown,32,Female,Stroke,10036
+PT-1626,Aisha Davis,20,Female,Deep Vein Thrombosis,10301
+PT-1627,Sarah Brown,41,Female,Liver Disease,10452
+PT-1628,Karen Tanaka,34,Female,Diabetes Complications,10016
+PT-1629,Carlos Garcia,69,Male,Cardiac Arrest,10028
+PT-1630,Jennifer Wang,92,Female,Gastroenteritis,10036
+PT-1631,Michael Garcia,41,Male,Cardiac Arrest,10467
+PT-1632,Priya Brown,23,Female,Fracture,10301
+PT-1633,William Williams,89,Male,Sepsis,10019
+PT-1634,Michael Wang,56,Male,Asthma Attack,10467
+PT-1635,Sanjay Smith,49,Male,Cancer Treatment,10019
+PT-1636,Rosa Khan,35,Female,Deep Vein Thrombosis,10452
+PT-1637,Aisha Patel,86,Female,Bronchitis,10075
+PT-1638,Robert Davis,22,Male,Appendicitis,10044
+PT-1639,Susan Jones,88,Female,Appendicitis,10301
+PT-1640,Sarah Jones,72,Female,Stroke,10467
+PT-1641,Sarah Kumar,38,Female,Liver Disease,10040
+PT-1642,Thomas Singh,36,Male,Gastroenteritis,10075
+PT-1643,Thomas Miller,65,Male,Deep Vein Thrombosis,10461
+PT-1644,Sanjay Jones,58,Male,Anemia,10028
+PT-1645,Hiroshi Davis,27,Male,Sepsis,10036
+PT-1646,Carlos Singh,26,Male,Hypertension Crisis,10023
+PT-1647,Priya Rodriguez,36,Female,Renal Failure,10003
+PT-1648,Michael Kumar,46,Male,Liver Disease,10036
+PT-1649,William Wang,57,Male,Deep Vein Thrombosis,10452
+PT-1650,Ali Patel,91,Male,Cancer Treatment,10467
+PT-1651,Kavita Brown,24,Female,COPD Exacerbation,10016
+PT-1652,Elizabeth Patel,86,Female,Gastroenteritis,10314
+PT-1653,Mei Tanaka,34,Female,Sepsis,10001
+PT-1654,David Jones,66,Male,Deep Vein Thrombosis,10003
+PT-1655,Amit Davis,71,Male,UTI,10065
+PT-1656,Ananya Khan,82,Female,Cancer Treatment,10003
+PT-1657,Aisha Davis,57,Female,Stroke,10010
+PT-1658,Priya Williams,28,Female,Stroke,10128
+PT-1659,William Tanaka,25,Male,Stroke,10010
+PT-1660,Mary Singh,83,Female,Fracture,10452
+PT-1661,Aisha Kim,33,Female,Liver Disease,10001
+PT-1662,James Singh,86,Male,Asthma Attack,10128
+PT-1663,Hiroshi Khan,39,Male,Bronchitis,10128
+PT-1664,John Patel,35,Male,Bronchitis,10022
+PT-1665,Sanjay Chen,66,Male,COPD Exacerbation,10022
+PT-1666,Raj Davis,87,Male,Diabetes Complications,10010
+PT-1667,Mei Martinez,51,Female,Appendicitis,10001
+PT-1668,Susan Martinez,83,Female,Pneumonia,10040
+PT-1669,Patricia Patel,18,Female,Cellulitis,10040
+PT-1670,Karen Patel,31,Female,Cardiac Arrest,10022
+PT-1671,Vikram Patel,19,Male,Diabetes Complications,10032
+PT-1672,Susan Williams,85,Female,Bronchitis,10044
+PT-1673,Linda Chen,18,Female,Fracture,10003
+PT-1674,Mohammed Kumar,65,Male,Cancer Treatment,10022
+PT-1675,Elizabeth Kim,52,Female,Diabetes Complications,10040
+PT-1676,Elizabeth Jones,63,Female,Anemia,10001
+PT-1677,Susan Brown,42,Female,Cancer Treatment,10019
+PT-1678,Vikram Singh,60,Male,Pneumonia,10065
+PT-1679,Mohammed Rodriguez,33,Male,Anemia,10452
+PT-1680,Barbara Sharma,69,Female,Bronchitis,10028
+PT-1681,Michael Brown,20,Male,Fracture,10044
+PT-1682,Aisha Smith,48,Female,Pneumonia,10016
+PT-1683,Kavita Smith,73,Female,Heart Failure,10010
+PT-1684,Mei Williams,72,Female,Renal Failure,10314
+PT-1685,Ali Garcia,49,Male,Sepsis,10036
+PT-1686,Jessica Singh,43,Female,Heart Failure,10036
+PT-1687,Richard Tanaka,37,Male,Renal Failure,10036
+PT-1688,Vikram Johnson,53,Male,Appendicitis,10044
+PT-1689,Mary Fernandez,43,Female,Stroke,10019
+PT-1690,Maria Wang,57,Female,Renal Failure,10128
+PT-1691,Maria Chen,25,Female,Bronchitis,10032
+PT-1692,Daniel Brown,52,Male,Asthma Attack,10003
+PT-1693,Maria Davis,58,Female,Pneumonia,10065
+PT-1694,James Johnson,59,Male,Appendicitis,10010
+PT-1695,Sarah Fernandez,30,Female,Anemia,10065
+PT-1696,Mei Patel,60,Female,Cancer Treatment,10036
+PT-1697,James Kim,34,Male,Hypertension Crisis,10022
+PT-1698,Elena Wang,65,Female,Renal Failure,10003
+PT-1699,Wei Kumar,29,Male,Diabetes Complications,10044
+PT-1700,Robert Tanaka,42,Male,Appendicitis,10040
+PT-1701,John Kim,61,Male,Cancer Treatment,10452
+PT-1702,Carlos Jones,23,Male,Fracture,10075
+PT-1703,Rosa Rodriguez,89,Female,Asthma Attack,10022
+PT-1704,Linda Singh,26,Female,Heart Failure,10032
+PT-1705,William Fernandez,53,Male,Fracture,10010
+PT-1706,Wei Johnson,42,Male,Liver Disease,10452
+PT-1707,William Khan,83,Male,Liver Disease,10467
+PT-1708,Fatima Fernandez,52,Female,Appendicitis,10065
+PT-1709,William Tanaka,45,Male,Deep Vein Thrombosis,10001
+PT-1710,Aisha Wang,51,Female,Cancer Treatment,10128
+PT-1711,Sarah Kim,33,Female,COPD Exacerbation,10128
+PT-1712,Carlos Davis,55,Male,Pneumonia,10044
+PT-1713,Barbara Rodriguez,24,Female,Renal Failure,10075
+PT-1714,James Patel,65,Male,Hypertension Crisis,10023
+PT-1715,Barbara Singh,55,Female,Hypertension Crisis,10019
+PT-1716,Amit Davis,53,Male,COPD Exacerbation,10003
+PT-1717,Carlos Tanaka,31,Male,Liver Disease,10003
+PT-1718,Arjun Davis,59,Male,Sepsis,10075
+PT-1719,Barbara Khan,47,Female,Anemia,10022
+PT-1720,Mohammed Williams,81,Male,COPD Exacerbation,10040
+PT-1721,William Miller,90,Male,Heart Failure,10065
+PT-1722,Mary Martinez,38,Female,COPD Exacerbation,10028
+PT-1723,John Jones,27,Male,Anemia,10128
+PT-1724,Fatima Brown,85,Female,Fracture,10001
+PT-1725,Vikram Kumar,20,Male,Diabetes Complications,10001
+PT-1726,David Davis,28,Male,Sepsis,10044
+PT-1727,James Brown,87,Male,Hypertension Crisis,10023
+PT-1728,David Chen,90,Male,UTI,10065
+PT-1729,Priya Chen,37,Female,Renal Failure,10019
+PT-1730,Rosa Brown,20,Female,Pneumonia,10036
+PT-1731,Linda Wang,71,Female,Fracture,10001
+PT-1732,James Davis,72,Male,Liver Disease,10044
+PT-1733,Karen Davis,67,Female,Diabetes Complications,10452
+PT-1734,Michael Davis,31,Male,Cancer Treatment,10022
+PT-1735,Hiroshi Sharma,33,Male,Asthma Attack,10023
+PT-1736,Hiroshi Jones,40,Male,Anemia,10461
+PT-1737,Kavita Garcia,72,Female,Fracture,10010
+PT-1738,Ananya Brown,52,Female,Heart Failure,10022
+PT-1739,Jennifer Smith,37,Female,Fracture,10016
+PT-1740,Vikram Khan,79,Male,Stroke,10036
+PT-1741,Sarah Jones,29,Female,Hypertension Crisis,10044
+PT-1742,Vikram Patel,58,Male,Heart Failure,10032
+PT-1743,Maria Fernandez,60,Female,Fracture,10128
+PT-1744,Maria Kim,81,Female,Gastroenteritis,10467
+PT-1745,Rosa Kim,47,Female,Liver Disease,10023
+PT-1746,Aisha Tanaka,46,Female,Stroke,10128
+PT-1747,Mary Miller,20,Female,Asthma Attack,10467
+PT-1748,Barbara Brown,25,Female,Asthma Attack,10022
+PT-1749,Daniel Khan,36,Male,Gastroenteritis,10032
+PT-1750,Richard Davis,25,Male,Fracture,10036
+PT-1751,Vikram Smith,72,Male,Asthma Attack,10019
+PT-1752,Wei Williams,79,Male,Cellulitis,10065
+PT-1753,David Patel,36,Male,Stroke,10128
+PT-1754,James Tanaka,71,Male,Fracture,10065
+PT-1755,Barbara Wang,56,Female,Heart Failure,10032
+PT-1756,Sakura Smith,54,Female,Diabetes Complications,10044
+PT-1757,Robert Fernandez,40,Male,Bronchitis,10065
+PT-1758,Vikram Singh,76,Male,Gastroenteritis,10003
+PT-1759,Jessica Singh,38,Female,Sepsis,10023
+PT-1760,Barbara Miller,69,Female,Cellulitis,10019
+PT-1761,Vikram Garcia,89,Male,Cellulitis,10023
+PT-1762,Mei Sharma,69,Female,Liver Disease,10065
+PT-1763,Amit Singh,42,Male,Sepsis,10036
+PT-1764,John Patel,60,Male,Cardiac Arrest,10128
+PT-1765,Elizabeth Kim,31,Female,Stroke,10075
+PT-1766,Daniel Miller,88,Male,Appendicitis,10019
+PT-1767,Thomas Williams,90,Male,Deep Vein Thrombosis,10019
+PT-1768,Patricia Johnson,58,Female,Stroke,10010
+PT-1769,Amit Martinez,68,Male,Bronchitis,10075
+PT-1770,Fatima Patel,34,Female,Diabetes Complications,10016
+PT-1771,Aisha Brown,82,Female,Fracture,10001
+PT-1772,Mei Tanaka,22,Female,Cancer Treatment,10065
+PT-1773,Arjun Williams,29,Male,Renal Failure,10075
+PT-1774,William Wang,84,Male,Cellulitis,10461
+PT-1775,Sakura Jones,61,Female,Cancer Treatment,10022
+PT-1776,Patricia Kumar,48,Female,Appendicitis,10314
+PT-1777,David Tanaka,81,Male,Diabetes Complications,10001
+PT-1778,Daniel Kim,29,Male,Heart Failure,10036
+PT-1779,Priya Garcia,55,Female,COPD Exacerbation,10023
+PT-1780,Elena Patel,63,Female,Stroke,10023
+PT-1781,Arjun Rodriguez,78,Male,Sepsis,10040
+PT-1782,Michael Tanaka,80,Male,Pneumonia,10022
+PT-1783,Fatima Singh,34,Female,UTI,10022
+PT-1784,Ananya Williams,70,Female,Bronchitis,10040
+PT-1785,Patricia Fernandez,25,Female,Renal Failure,10467
+PT-1786,David Brown,55,Male,Liver Disease,10065
+PT-1787,Jennifer Davis,67,Female,UTI,10023
+PT-1788,Sakura Khan,86,Female,UTI,10036
+PT-1789,William Brown,68,Male,Anemia,10075
+PT-1790,Priya Williams,58,Female,Hypertension Crisis,10314
+PT-1791,Susan Chen,32,Female,Sepsis,10040
+PT-1792,Carlos Jones,78,Male,Fracture,10075
+PT-1793,Elena Johnson,66,Female,Pneumonia,10022
+PT-1794,Mei Miller,24,Female,Appendicitis,10001
+PT-1795,Sarah Rodriguez,40,Female,Stroke,10044
+PT-1796,Thomas Kumar,28,Male,Cancer Treatment,10040
+PT-1797,Aisha Miller,51,Female,COPD Exacerbation,10019
+PT-1798,Sanjay Sharma,56,Male,COPD Exacerbation,10075
+PT-1799,Maria Chen,78,Female,Gastroenteritis,10065
+PT-1800,Ananya Tanaka,67,Female,Cardiac Arrest,10467
+PT-1801,John Tanaka,36,Male,Hypertension Crisis,10016
+PT-1802,David Khan,36,Male,Heart Failure,10016
+PT-1803,Sanjay Rodriguez,84,Male,Cardiac Arrest,10040
+PT-1804,Arjun Tanaka,30,Male,Pneumonia,10075
+PT-1805,Sanjay Kim,39,Male,Cellulitis,10028
+PT-1806,Amit Miller,42,Male,Deep Vein Thrombosis,10001
+PT-1807,Ananya Smith,56,Female,Cancer Treatment,10461
+PT-1808,Mohammed Khan,70,Male,Anemia,10022
+PT-1809,Rosa Singh,84,Female,Hypertension Crisis,10036
+PT-1810,Arjun Singh,65,Male,COPD Exacerbation,10467
+PT-1811,Carlos Singh,66,Male,Cancer Treatment,10032
+PT-1812,Kavita Brown,29,Female,Diabetes Complications,10023
+PT-1813,Hiroshi Singh,31,Male,Heart Failure,10314
+PT-1814,Arjun Wang,92,Male,Pneumonia,10010
+PT-1815,Susan Davis,76,Female,Gastroenteritis,10028
+PT-1816,Richard Chen,33,Male,Asthma Attack,10040
+PT-1817,Fatima Smith,65,Female,Renal Failure,10461
+PT-1818,Sarah Rodriguez,57,Female,Anemia,10128
+PT-1819,Sanjay Johnson,19,Male,Cardiac Arrest,10044
+PT-1820,Aisha Fernandez,58,Female,Hypertension Crisis,10065
+PT-1821,Jessica Kim,68,Female,Appendicitis,10314
+PT-1822,Patricia Tanaka,72,Female,Fracture,10028
+PT-1823,Vikram Sharma,84,Male,COPD Exacerbation,10032
+PT-1824,Michael Jones,82,Male,Diabetes Complications,10301
+PT-1825,Sarah Kim,38,Female,Hypertension Crisis,10075
+PT-1826,John Smith,73,Male,Cardiac Arrest,10301
+PT-1827,James Fernandez,87,Male,Stroke,10301
+PT-1828,Mary Jones,76,Female,Asthma Attack,10065
+PT-1829,Joseph Martinez,42,Male,Gastroenteritis,10128
+PT-1830,Sarah Johnson,53,Female,Stroke,10044
+PT-1831,Wei Brown,32,Male,UTI,10314
+PT-1832,Michael Jones,54,Male,Sepsis,10065
+PT-1833,John Chen,64,Male,Appendicitis,10028
+PT-1834,Mohammed Smith,70,Male,Stroke,10452
+PT-1835,Richard Singh,66,Male,Hypertension Crisis,10040
+PT-1836,William Martinez,19,Male,COPD Exacerbation,10301
+PT-1837,Michael Sharma,62,Male,Heart Failure,10314
+PT-1838,William Wang,50,Male,Diabetes Complications,10075
+PT-1839,Carlos Smith,84,Male,Bronchitis,10044
+PT-1840,Amit Brown,45,Male,Cardiac Arrest,10016
+PT-1841,Joseph Williams,34,Male,Sepsis,10003
+PT-1842,Susan Williams,62,Female,Gastroenteritis,10010
+PT-1843,Mei Singh,83,Female,Liver Disease,10075
+PT-1844,Elizabeth Miller,53,Female,Liver Disease,10036
+PT-1845,Elizabeth Miller,80,Female,Anemia,10040
+PT-1846,Kavita Rodriguez,58,Female,Cellulitis,10036
+PT-1847,Maria Miller,90,Female,Asthma Attack,10022
+PT-1848,Arjun Garcia,22,Male,Bronchitis,10003
+PT-1849,Karen Fernandez,85,Female,Asthma Attack,10028
+PT-1850,Michael Garcia,59,Male,Anemia,10065
+PT-1851,Jessica Williams,45,Female,Asthma Attack,10022
+PT-1852,Raj Brown,19,Male,Hypertension Crisis,10001
+PT-1853,Susan Khan,90,Female,Hypertension Crisis,10128
+PT-1854,Vikram Martinez,45,Male,Bronchitis,10075
+PT-1855,Carlos Rodriguez,27,Male,Deep Vein Thrombosis,10032
+PT-1856,Priya Sharma,43,Female,Appendicitis,10019
+PT-1857,Mei Johnson,53,Female,Anemia,10036
+PT-1858,Arjun Garcia,59,Male,Deep Vein Thrombosis,10028
+PT-1859,Wei Smith,54,Male,Cardiac Arrest,10301
+PT-1860,Arjun Martinez,34,Male,Liver Disease,10019
+PT-1861,Raj Smith,26,Male,Heart Failure,10036
+PT-1862,Karen Rodriguez,58,Female,Asthma Attack,10028
+PT-1863,Carlos Sharma,81,Male,Cellulitis,10019
+PT-1864,Karen Khan,81,Female,Diabetes Complications,10022
+PT-1865,James Davis,24,Male,Cardiac Arrest,10044
+PT-1866,Raj Singh,46,Male,COPD Exacerbation,10023
+PT-1867,Amit Kim,18,Male,Pneumonia,10003
+PT-1868,Michael Johnson,56,Male,Stroke,10003
+PT-1869,Kavita Kumar,52,Female,COPD Exacerbation,10044
+PT-1870,Linda Jones,58,Female,Fracture,10301
+PT-1871,Sakura Brown,84,Female,Bronchitis,10128
+PT-1872,Mei Rodriguez,59,Female,Heart Failure,10128
+PT-1873,Thomas Martinez,28,Male,Asthma Attack,10467
+PT-1874,Richard Williams,27,Male,Heart Failure,10019
+PT-1875,James Miller,77,Male,Liver Disease,10075
+PT-1876,Linda Sharma,44,Female,Deep Vein Thrombosis,10461
+PT-1877,Karen Khan,37,Female,Bronchitis,10036
+PT-1878,Joseph Patel,67,Male,UTI,10314
+PT-1879,Vikram Miller,26,Male,Sepsis,10032
+PT-1880,Daniel Tanaka,31,Male,Fracture,10040
+PT-1881,Michael Davis,20,Male,UTI,10065
+PT-1882,Mary Chen,85,Female,UTI,10022
+PT-1883,Linda Kim,28,Female,Asthma Attack,10032
+PT-1884,David Kumar,82,Male,Anemia,10461
+PT-1885,Patricia Khan,52,Female,Asthma Attack,10036
+PT-1886,Vikram Singh,42,Male,Cancer Treatment,10075
+PT-1887,Elizabeth Fernandez,53,Female,Bronchitis,10314
+PT-1888,Aisha Singh,31,Female,Pneumonia,10128
+PT-1889,Joseph Brown,24,Male,Pneumonia,10301
+PT-1890,Jessica Williams,86,Female,Diabetes Complications,10003
+PT-1891,Hiroshi Kumar,68,Male,Liver Disease,10036
+PT-1892,Thomas Chen,44,Male,COPD Exacerbation,10075
+PT-1893,Karen Fernandez,54,Female,Cardiac Arrest,10036
+PT-1894,Ali Fernandez,79,Male,Cancer Treatment,10128
+PT-1895,Raj Williams,39,Male,COPD Exacerbation,10016
+PT-1896,Barbara Smith,78,Female,Anemia,10016
+PT-1897,William Rodriguez,27,Male,COPD Exacerbation,10001
+PT-1898,Mei Tanaka,18,Female,Heart Failure,10128
+PT-1899,Linda Johnson,20,Female,Deep Vein Thrombosis,10010
+PT-1900,Ali Wang,39,Male,Fracture,10036
+PT-1901,Daniel Sharma,75,Male,Heart Failure,10022
+PT-1902,Mei Rodriguez,64,Female,UTI,10001
+PT-1903,Karen Sharma,84,Female,Cellulitis,10452
+PT-1904,Thomas Wang,20,Male,Fracture,10032
+PT-1905,David Patel,81,Male,Cardiac Arrest,10128
+PT-1906,Ananya Miller,29,Female,Appendicitis,10028
+PT-1907,Thomas Kim,75,Male,Bronchitis,10065
+PT-1908,Ananya Sharma,68,Female,Deep Vein Thrombosis,10032
+PT-1909,Karen Miller,23,Female,Deep Vein Thrombosis,10461
+PT-1910,Kavita Brown,73,Female,UTI,10301
+PT-1911,Karen Brown,19,Female,Heart Failure,10044
+PT-1912,Barbara Wang,55,Female,Cellulitis,10467
+PT-1913,Daniel Chen,54,Male,Stroke,10010
+PT-1914,Arjun Johnson,45,Male,Cancer Treatment,10301
+PT-1915,Robert Chen,57,Male,Cardiac Arrest,10032
+PT-1916,Mary Johnson,50,Female,Fracture,10022
+PT-1917,Aisha Kim,37,Female,Stroke,10003
+PT-1918,Richard Singh,92,Male,Stroke,10010
+PT-1919,Robert Chen,63,Male,Renal Failure,10028
+PT-1920,Fatima Brown,51,Female,Cancer Treatment,10314
+PT-1921,Elizabeth Tanaka,73,Female,Hypertension Crisis,10301
+PT-1922,Richard Rodriguez,35,Male,Anemia,10467
+PT-1923,Daniel Martinez,28,Male,Cancer Treatment,10301
+PT-1924,Rosa Garcia,66,Female,Anemia,10036
+PT-1925,Ali Khan,58,Male,Bronchitis,10022
+PT-1926,Ananya Singh,77,Female,Anemia,10032
+PT-1927,Mary Kim,21,Female,Anemia,10023
+PT-1928,Hiroshi Martinez,49,Male,Deep Vein Thrombosis,10461
+PT-1929,Barbara Fernandez,87,Female,Deep Vein Thrombosis,10010
+PT-1930,Vikram Jones,69,Male,Cardiac Arrest,10040
+PT-1931,Patricia Williams,25,Female,Sepsis,10036
+PT-1932,Kavita Brown,55,Female,Deep Vein Thrombosis,10452
+PT-1933,Patricia Brown,92,Female,Bronchitis,10019
+PT-1934,Ali Jones,89,Male,Heart Failure,10044
+PT-1935,David Martinez,57,Male,Cardiac Arrest,10452
+PT-1936,Michael Williams,18,Male,Fracture,10314
+PT-1937,Ali Brown,49,Male,Appendicitis,10036
+PT-1938,Mary Wang,74,Female,Liver Disease,10019
+PT-1939,Daniel Kumar,79,Male,COPD Exacerbation,10128
+PT-1940,Kavita Khan,33,Female,Anemia,10044
+PT-1941,William Jones,48,Male,COPD Exacerbation,10461
+PT-1942,Mohammed Chen,55,Male,Cancer Treatment,10036
+PT-1943,Ananya Rodriguez,68,Female,Liver Disease,10036
+PT-1944,Maria Singh,36,Female,Cardiac Arrest,10010
+PT-1945,Linda Tanaka,67,Female,Cardiac Arrest,10301
+PT-1946,Patricia Fernandez,74,Female,Pneumonia,10022
+PT-1947,Arjun Khan,53,Male,Cardiac Arrest,10065
+PT-1948,Aisha Wang,44,Female,Asthma Attack,10461
+PT-1949,Aisha Williams,40,Female,Fracture,10022
+PT-1950,Sakura Jones,53,Female,Cancer Treatment,10028
+PT-1951,Mohammed Kumar,78,Male,Cellulitis,10065
+PT-1952,Barbara Sharma,92,Female,Asthma Attack,10301
+PT-1953,Jennifer Johnson,21,Female,COPD Exacerbation,10128
+PT-1954,Michael Chen,78,Male,Hypertension Crisis,10128
+PT-1955,Michael Garcia,67,Male,Anemia,10023
+PT-1956,Hiroshi Rodriguez,32,Male,Pneumonia,10023
+PT-1957,Ananya Fernandez,21,Female,COPD Exacerbation,10016
+PT-1958,Arjun Kumar,35,Male,Deep Vein Thrombosis,10467
+PT-1959,Richard Rodriguez,80,Male,UTI,10010
+PT-1960,Richard Garcia,73,Male,Bronchitis,10075
+PT-1961,Wei Smith,30,Male,Appendicitis,10019
+PT-1962,James Patel,70,Male,Deep Vein Thrombosis,10467
+PT-1963,Raj Garcia,85,Male,Heart Failure,10075
+PT-1964,Wei Chen,82,Male,Asthma Attack,10022
+PT-1965,John Khan,72,Male,Liver Disease,10023
+PT-1966,David Wang,56,Male,Diabetes Complications,10036
+PT-1967,Jessica Johnson,87,Female,Hypertension Crisis,10001
+PT-1968,Daniel Rodriguez,67,Male,Asthma Attack,10023
+PT-1969,Daniel Williams,86,Male,Deep Vein Thrombosis,10128
+PT-1970,Fatima Fernandez,25,Female,Gastroenteritis,10036
+PT-1971,Sarah Smith,22,Female,Hypertension Crisis,10032
+PT-1972,Susan Sharma,25,Female,Fracture,10075
+PT-1973,Patricia Davis,81,Female,Stroke,10301
+PT-1974,Amit Williams,71,Male,Cellulitis,10314
+PT-1975,Carlos Chen,34,Male,Sepsis,10019
+PT-1976,Robert Chen,82,Male,Renal Failure,10022
+PT-1977,Mei Martinez,47,Female,Cardiac Arrest,10019
+PT-1978,Richard Kim,66,Male,Cardiac Arrest,10467
+PT-1979,Patricia Kumar,66,Female,Fracture,10032
+PT-1980,Rosa Jones,32,Female,UTI,10036
+PT-1981,Ananya Miller,61,Female,Anemia,10019
+PT-1982,Joseph Williams,19,Male,Renal Failure,10032
+PT-1983,James Davis,25,Male,Stroke,10019
+PT-1984,Arjun Garcia,54,Male,Pneumonia,10016
+PT-1985,Kavita Davis,55,Female,Fracture,10314
+PT-1986,Mei Brown,27,Female,Stroke,10003
+PT-1987,Mohammed Patel,46,Male,UTI,10010
+PT-1988,Rosa Martinez,49,Female,Bronchitis,10003
+PT-1989,Rosa Wang,31,Female,Pneumonia,10022
+PT-1990,Kavita Chen,53,Female,Stroke,10075
+PT-1991,Ali Davis,57,Male,Gastroenteritis,10075
+PT-1992,Amit Jones,22,Male,Renal Failure,10040
+PT-1993,Linda Smith,81,Female,Pneumonia,10003
+PT-1994,Elena Kumar,56,Female,Stroke,10019
+PT-1995,Kavita Kumar,81,Female,Cardiac Arrest,10028
+PT-1996,Sakura Johnson,46,Female,Appendicitis,10028
+PT-1997,Sanjay Kim,24,Male,Cancer Treatment,10019
+PT-1998,Mary Fernandez,61,Female,Sepsis,10301
+PT-1999,James Sharma,73,Male,Anemia,10019
+PT-2000,Carlos Kumar,54,Male,Gastroenteritis,10040
